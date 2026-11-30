@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T16:44:10Z",
+  "updated_at": "2026-11-30T09:43:15Z",
   "journals": {
     "NC": {
       "name": "Nature Communications",
@@ -89,11 +89,11 @@
     {
       "journal": "JHM",
       "journal_name": "Journal of Hazardous Materials",
-      "title": "Physiological and molecular responses of Enterococcus faecium IB-1 to Cd stress: Insights from transcriptional regulation and extracellular immobilization",
+      "title": "Phosphate-solubilising bacteria enhance Cd and Pb immobilisation using phosphate rock powder: Distinct regulation by pH and urea supply",
       "abstract": "",
       "published": "2026-12-01",
-      "doi": "10.1016/j.jhazmat.2026.144188",
-      "url": "https://doi.org/10.1016/j.jhazmat.2026.144188",
+      "doi": "10.1016/j.jhazmat.2026.144234",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144234",
       "title_zh": "",
       "abstract_zh": "（暂无摘要）",
       "pollutant_categories": [],
@@ -105,11 +105,11 @@
     {
       "journal": "JHM",
       "journal_name": "Journal of Hazardous Materials",
-      "title": "Phosphate-solubilising bacteria enhance Cd and Pb immobilisation using phosphate rock powder: Distinct regulation by pH and urea supply",
+      "title": "Physiological and molecular responses of Enterococcus faecium IB-1 to Cd stress: Insights from transcriptional regulation and extracellular immobilization",
       "abstract": "",
       "published": "2026-12-01",
-      "doi": "10.1016/j.jhazmat.2026.144234",
-      "url": "https://doi.org/10.1016/j.jhazmat.2026.144234",
+      "doi": "10.1016/j.jhazmat.2026.144188",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144188",
       "title_zh": "",
       "abstract_zh": "（暂无摘要）",
       "pollutant_categories": [],
@@ -256,22 +256,6 @@
     {
       "journal": "JHM",
       "journal_name": "Journal of Hazardous Materials",
-      "title": "Burn temperature governs attenuation and enhancement of montmorillonite colloid-facilitated Cd2+ transport by biomass burning-derived water-soluble organic matter",
-      "abstract": "",
-      "published": "2026-12-01",
-      "doi": "10.1016/j.jhazmat.2026.144334",
-      "url": "https://doi.org/10.1016/j.jhazmat.2026.144334",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "JHM",
-      "journal_name": "Journal of Hazardous Materials",
       "title": "Efficient solar spectrum partitioning in a photoelectrochemical-Fenton process for synergistic hydroxyl radical generation solely from water",
       "abstract": "",
       "published": "2026-12-01",
@@ -293,6 +277,22 @@
       "published": "2026-12-01",
       "doi": "10.1016/j.jhazmat.2026.144277",
       "url": "https://doi.org/10.1016/j.jhazmat.2026.144277",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "Burn temperature governs attenuation and enhancement of montmorillonite colloid-facilitated Cd2+ transport by biomass burning-derived water-soluble organic matter",
+      "abstract": "",
+      "published": "2026-12-01",
+      "doi": "10.1016/j.jhazmat.2026.144334",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144334",
       "title_zh": "",
       "abstract_zh": "（暂无摘要）",
       "pollutant_categories": [],
@@ -356,669 +356,11 @@
       "is_emerging_pollutant": true,
       "microplastic_themes": [],
       "relevance_score": 2
-    },
-    {
-      "journal": "NC",
-      "journal_name": "Nature Communications",
-      "title": "EI24 inhibits CD8 T cell aging and age-related disorders through suppressing ER stress and mitochondrial dysfunction",
-      "abstract": "",
-      "published": "2026-11-29",
-      "doi": "10.1038/s41467-026-79778-x",
-      "url": "https://doi.org/10.1038/s41467-026-79778-x",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "NC",
-      "journal_name": "Nature Communications",
-      "title": "CBX5 lactylation-driven phase separation promotes smooth muscle senescence in diabetic erectile dysfunction",
-      "abstract": "",
-      "published": "2026-11-29",
-      "doi": "10.1038/s41467-026-79385-w",
-      "url": "https://doi.org/10.1038/s41467-026-79385-w",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "NC",
-      "journal_name": "Nature Communications",
-      "title": "Structure-guided mapping identifies a cryptic epitope targeted by synergistic nanobodies against canine parvovirus",
-      "abstract": "Abstract Canine parvovirus (CPV) variants undermine vaccines, creating a need for broad-spectrum antivirals. Using camelid immunization and phage display, we isolate two potent nanobodies, VHH60 and VHH180. They bind broadly and with high affinity (K D 0.0017 ~ 0.608 nM) to major CPV strains and feline panleukopenia virus, and neutralize infection efficiently (NT50 0.091 ~ 0.536 µM). Cryo-EM structures (2.87 ~ 3.24 Å) reveal distinct neutralization mechanisms. VHH180 blocks the TfR-binding site, while VHH60 targets a cryptic conserved epitope near the two-fold axis, overlapping the sialic acid binding region. Using this insight, we engineer a bispecific antibody. We first validate its efficacy in a CPV-susceptible mouse model, where a single dose achieves viral clearance comparable to a commercial monoclonal antibody. Subsequently, we further evaluate the bispecific antibody in a canine infection model, the natural host of CPV. Treatment with this bispecific antibody again achieves viral clearance comparable to that of a commercial monoclonal antibody. These findings provide a therapeutic candidate and provide a structure guided framework for designing synergistic antibodies against conserved, susceptible epitopes that may possibly overcome viral antigenic drift.",
-      "published": "2026-11-29",
-      "doi": "10.1038/s41467-026-79074-8",
-      "url": "https://doi.org/10.1038/s41467-026-79074-8",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "NC",
-      "journal_name": "Nature Communications",
-      "title": "Genomic characterisation of Mycoplasma genitalium in Victoria, Australia, reveals lineage diversification and antimicrobial resistance drivers",
-      "abstract": "Abstract Mycoplasma genitalium is a sexually transmitted infection where antimicrobial resistance poses marked challenges to patient care and public health. Genetic studies of M. genitalium have remained limited due to the fastidious culture requirements of this organism. To address this, we developed a targeted and culture-independent sequencing approach to enable genomic studies. A global data set of 220 M. genitalium genomes was compiled, comprising contemporary genomes from Victoria, Australia ( n = 189), and publicly available genomes sourced globally ( n = 31). Major lineages were identified, with many showing evidence of transmitted antimicrobial resistance. Macrolide resistance associated variants were pervasive and have reached concerning rates in Australia (152/189; 80.4%), while known fluoroquinolone resistance–associated variants correlated with treatment failure (aOR 22.67; 95% CI 4.08-168.4). Of genomes with metadata, most were derived from gay, bisexual and other men who have sex with men (55/113; 48.7%); one lineage showed a higher percentage of women (17/63; 27%), and another a higher percentage of heterosexual men (21/43; 48.8%). Genome-based typing schemes are shown to offer higher resolution and robustness when compared with traditional single-locus approaches. Together these findings clarify M. genitalium population structure and drivers of resistance, with genomics adding value in identifying effective treatments and guiding public health responses.",
-      "published": "2026-11-29",
-      "doi": "10.1038/s41467-026-79847-1",
-      "url": "https://doi.org/10.1038/s41467-026-79847-1",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "EST",
-      "journal_name": "Environmental Science & Technology",
-      "title": "Petrogenic\nOrganic\nCarbon Weathering Fluxes in Anthropogenically\nPerturbed River Basins",
-      "abstract": "Abstract Oxidative weathering of petrogenic organic carbon (OCpetro) releases CO2 into the atmosphere and plays a key role in the geological carbon cycle. Rhenium (Re) has recently been used to trace OCpetro oxidation, but its reliability in large, human-impacted rivers remains uncertain. Here, we analyze dissolved Re and major ions in the Yangtze and the Yellow Rivers, together with Re and elemental compositions of sediments and bedrock, to quantify anthropogenic Re inputs and refine OCpetro weathering fluxes. Using headwater-derived Re–SO42– relationships combined with historical background sulfate records, we separate natural and anthropogenic Re. Dissolved Re in midlower mainstreams and major tributaries is strongly enriched, with anthropogenic inputs accounting for &gt;65% of total riverine Re. After correcting for anthropogenic Re, apportioning natural sources, and incorporating bedload OCpetro contents, we estimate OCpetro weathering rates of 2.88+0.97/–0.95 tC/km2/yr for the Yangtze Basin and 0.21+0.08/–0.08 tC/km2/yr for the Yellow River Basin. The OCpetro fluxes are relatively uniform along the Yangtze due to substantial tributary OCpetro weathering, whereas the Yellow River shows high fluxes in the headwater and a pronounced midstream decline across the Chinese Loess Plateau. Our results show that explicit correction for anthropogenic Re is essential to avoid overestimating OCpetro weathering in major rivers.",
-      "published": "2026-11-29",
-      "doi": "10.1021/acs.est.6c01574",
-      "url": "https://doi.org/10.1021/acs.est.6c01574",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "NC",
-      "journal_name": "Nature Communications",
-      "title": "EGMOF: efficient generation of metal-organic frameworks using a hybrid diffusion-transformer architecture",
-      "abstract": "",
-      "published": "2026-11-28",
-      "doi": "10.1038/s41467-026-79640-0",
-      "url": "https://doi.org/10.1038/s41467-026-79640-0",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "NC",
-      "journal_name": "Nature Communications",
-      "title": "A20 critically regulates divergent mouse Kupffer cell responses to LPS and gram-negative bacterial infection",
-      "abstract": "",
-      "published": "2026-11-28",
-      "doi": "10.1038/s41467-026-79712-1",
-      "url": "https://doi.org/10.1038/s41467-026-79712-1",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "NC",
-      "journal_name": "Nature Communications",
-      "title": "Transpiration-driven solvent welding for extendable 3D soft strain sensing modules",
-      "abstract": "",
-      "published": "2026-11-28",
-      "doi": "10.1038/s41467-026-79666-4",
-      "url": "https://doi.org/10.1038/s41467-026-79666-4",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "NC",
-      "journal_name": "Nature Communications",
-      "title": "Higher-achieving Norwegian schools show smaller gender gaps and weaker non-cognitive genetic associations with grades",
-      "abstract": "Abstract Across many educational contexts, boys have, on average, received lower grades than girls. Grades also vary within gender groups and are associated with cognitive performance and behavioral, motivational and personality-related characteristics often referred to as non-cognitive skills. Here, we examine how grade point average gaps vary across lower-secondary schools in Norway, using a within-family genetic design to test interactions between gender, schools and polygenic indexes for cognitive and non-cognitive aspects of educational attainment in 36,800 students aged 16. Random-effects models reveal school-level variation in achievement gaps: a one standard deviation higher school-average in grades is associated with a 0.07 standard deviation smaller gender gap, and weaker associations between the polygenic index for non-cognitive skills and grades, especially among boys. Analyses using population-representative data show that school environments considered beneficial are positively associated with grades for both genders, with stronger associations for boys. In schools serving students with higher mean parental income and higher average teacher educational attainment, associations between the non-cognitive polygenic index and grades are weaker, with similar reductions for boys and girls. These findings identify school contexts in which achievement differences associated with gender and polygenic indexes for non-cognitive skills are smaller.",
-      "published": "2026-11-28",
-      "doi": "10.1038/s41467-026-79919-2",
-      "url": "https://doi.org/10.1038/s41467-026-79919-2",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "NC",
-      "journal_name": "Nature Communications",
-      "title": "A pervasive but uneven loss of global natural forests under multi-risk exposures",
-      "abstract": "",
-      "published": "2026-11-28",
-      "doi": "10.1038/s41467-026-79743-8",
-      "url": "https://doi.org/10.1038/s41467-026-79743-8",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "NC",
-      "journal_name": "Nature Communications",
-      "title": "TransRBP unravels m6A-RBP interaction and reveals its disease implications",
-      "abstract": "",
-      "published": "2026-11-28",
-      "doi": "10.1038/s41467-026-79776-z",
-      "url": "https://doi.org/10.1038/s41467-026-79776-z",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "NC",
-      "journal_name": "Nature Communications",
-      "title": "Carbon nucleophile-mediated pyridine ring-opening enables Polymethine-functionalized Cyanine 9",
-      "abstract": "",
-      "published": "2026-11-28",
-      "doi": "10.1038/s41467-026-79739-4",
-      "url": "https://doi.org/10.1038/s41467-026-79739-4",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "NC",
-      "journal_name": "Nature Communications",
-      "title": "Z-TAC enables custom and combinatorial degradation of cell surface proteins",
-      "abstract": "",
-      "published": "2026-11-28",
-      "doi": "10.1038/s41467-026-79448-y",
-      "url": "https://doi.org/10.1038/s41467-026-79448-y",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "NC",
-      "journal_name": "Nature Communications",
-      "title": "Molecular mechanism of IF1- and IF2-driven translation initiation in bacteria",
-      "abstract": "Abstract Bacterial translation initiation is a highly regulated process that is essential for accurate start codon selection and the assembly of an elongation-competent ribosome. Two initiation factors, IF1 and IF3 contribute to quality control for the formation of the 30S preinitiation complex (30S PIC), while the GTPase IF2 facilitates stable initiator tRNA binding and promotes subunit association. However, the molecular mechanism of IF1’s action and the regulatory role of IF2-mediated GTP hydrolysis and inorganic phosphate (Pi) release remain poorly understood. Using ensemble cryo-EM integrated with fast-kinetics, we delineate the translation initiation pathway involving IF1 and IF2. We show that IF1 transiently associates with the 30S subunit and interferes with the formation of multiple inter-subunit bridges. In addition, IF2 promotes subunit association by stabilizing the 30S PIC through interactions mediated by its N-terminal domains. IF1 departure happens after or concomitant with GTP hydrolysis, after which the inter-subunit bridges are established. GTP hydrolysis and Pi release also trigger remodeling of IF2 followed by its departure from the 70S initiation complex. These findings reveal how the coordinated interplay of IF1 and IF2 with the ribosome effectively contributes to the formation of an elongation-competent 70S initiation complex.",
-      "published": "2026-11-28",
-      "doi": "10.1038/s41467-026-79699-9",
-      "url": "https://doi.org/10.1038/s41467-026-79699-9",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "NC",
-      "journal_name": "Nature Communications",
-      "title": "Engineering electrolyte ion solvation structures for next-generation batteries",
-      "abstract": "",
-      "published": "2026-11-28",
-      "doi": "10.1038/s41467-026-79910-x",
-      "url": "https://doi.org/10.1038/s41467-026-79910-x",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "NC",
-      "journal_name": "Nature Communications",
-      "title": "Genomic surveillance tracks the disappearance and reintroduction of seasonal influenza virus in Aotearoa New Zealand",
-      "abstract": "",
-      "published": "2026-11-28",
-      "doi": "10.1038/s41467-026-79716-x",
-      "url": "https://doi.org/10.1038/s41467-026-79716-x",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "NC",
-      "journal_name": "Nature Communications",
-      "title": "Tailoring diet and temperature to enable sex-aware modelling of MASLD in mice",
-      "abstract": "",
-      "published": "2026-11-28",
-      "doi": "10.1038/s41467-026-79878-8",
-      "url": "https://doi.org/10.1038/s41467-026-79878-8",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "EST",
-      "journal_name": "Environmental Science & Technology",
-      "title": "Scalable\nCatalytic Ceramic Membranes with Descriptor-Guided\nElectronic Coordination Engineering for Sustainable Wastewater Treatment",
-      "abstract": "Abstract Industrial wastewater treatment remains constrained by low efficiency, poor selectivity, and high carbon emissions, hindering the realization of carbon neutrality. Here, we bridge electronic-level catalyst design and scale-up catalytic ceramic membrane (CCM) fabrication for selective singlet oxygen (1O2)-driven sustainable industrial wastewater treatment. By integrating density functional theory calculations with machine learning, a unified descriptor is established to predict 1O2 selectivity, identifying Co–N3 containing nitrogen vacancies (Nv) as uniquely favorable for peroxymonosulfate (PMS) activation. Guided by this insight, we develop single-atom CCMs via a scalable in situ modification–impregnation–calcination strategy. The resulting Co–N3 CCM/PMS system delivers ultrafast catalytic kinetics (8.1 × 103 min–1) for sulfamethoxazole removal while maintaining a high permeability of 150 L m–2 h–1. Coordination unsaturation and Nv in Co–N3 cooperatively optimize d-band characteristics and enhance electron delocalization around the Co center, thereby facilitating Co(II)/Co(III) redox cycling and steering selective transition from the electron-transfer process to 1O2. The application scope of the Co–N3 CCM is further expanded by using H2O2 as an alternative oxidant. The Co–N3 CCM/H2O2 system achieves &gt;50% reductions in carbon footprint and cost for pharmaceutical wastewater treatment relative to conventional Fenton treatment, and its scale-up tubular counterpart maintains &gt;60% chemical oxygen demand removal during a 7-day pilot-scale test of coal-chemical wastewater. This work establishes an end-to-end approach linking intelligent single-atom design and reaction-oriented catalytic membrane synthesis to real-world applications, offering a scalable, low-carbon pathway for industrial wastewater treatment.",
-      "published": "2026-11-28",
-      "doi": "10.1021/acs.est.6c11416",
-      "url": "https://doi.org/10.1021/acs.est.6c11416",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [
-        "药物与个人护理品"
-      ],
-      "is_microplastic": false,
-      "is_emerging_pollutant": true,
-      "microplastic_themes": [],
-      "relevance_score": 1
-    },
-    {
-      "journal": "EST",
-      "journal_name": "Environmental Science & Technology",
-      "title": "Reconstructing Two\nDecades of Traffic Emissions with\na Tabular Foundation Model: Declining Burdens but Persistent Inequality\nin Hong Kong",
-      "abstract": "Abstract Environmental inequality is often assessed cross-sectionally, revealing who bears disproportionate burdens, but not whether disparities persist, narrow, or rebound as cities evolve. Longitudinal evidence can determine whether cleaner vehicles deliver durable equity gains and how traffic activity and population redistribution shape these outcomes. We examined these dynamics in Hong Kong using TabPFN, a tabular foundation model, to integrate multisource traffic data and reconstruct road-segment-level, vehicle-class-resolved NOx and PM2.5 emissions from 2003 to 2023. TabPFN outperformed gradient-boosting models, with vehicle-class R2 values of 0.65–0.79. Combined with time-varying census demographics, these estimates tracked inequality as traffic burdens and populations evolved. NOx and PM2.5 emissions declined by 81.8% and 42.7%, respectively, yet the distributional benefits were not sustained. Income- and ethnicity-related disparities in NOx burdens narrowed between 2003 and 2013 as reductions from private cars and taxis were concentrated in communities with higher burdens. After 2013, disparities widened again, although remaining below initial levels as residual burdens increasingly became associated with goods vehicles and buses in suburban growth areas with more disadvantaged populations. Findings reveal that population redistribution and changing traffic demand can reshape who benefits from declining emissions, underscoring the need to evaluate environmental justice longitudinally in the context of urban development.",
-      "published": "2026-11-28",
-      "doi": "10.1021/acs.est.6c11322",
-      "url": "https://doi.org/10.1021/acs.est.6c11322",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "EST",
-      "journal_name": "Environmental Science & Technology",
-      "title": "Electron-Transfer-Associated\nOrganic Fouling Behaviors\non Hollow Fiber Manganese Oxide Membranes",
-      "abstract": "Abstract Organic fouling remains a primary barrier in low-pressure membrane processes, and inorganic coatings offer a promising route to regulate foulant transformation, due to interfacial redox activity. However, the mechanism of interfacial reactivity that governs membrane fouling remains unclear. We assembled a manganese oxide (MnOx) nanolayer on hollow fiber membrane to probe the foulant-specific responses and interfacial redox chemistry at the reactive nanolayer for humic acid (HA) and bovine serum albumin (BSA). Gravity-driven ultrafiltration experiments showed that the MnOx nanolayer weakened the initial adhesion of both foulants, yet mitigated HA fouling but aggravated BSA fouling. Electrochemical impedance spectroscopy indicated more facile interfacial electron transfer with HA than with BSA (407.4 vs 673.0 Ω), consistent with the electron-donating phenolic and aromatic moieties of HA. At the MnOx interface, favorable interfacial electron transfer drove redox-enhanced transformation of the adsorbed HA molecules into less accumulative products, yielding a thinner and softer fouling layer. In contrast, BSA presented fewer accessible electron-donating sites and interacted with MnOx through specific amino-acid residues, and then proteins underwent conformational rearrangement that exposed additional attachment sites, producing sustained accumulation and formation of a denser and more rigid fouling layer. These findings establish interfacial electron-transfer behavior as the key determinant of molecular response and subsequent organic fouling evolution at redox-active membrane surfaces.",
-      "published": "2026-11-28",
-      "doi": "10.1021/acs.est.6c16005",
-      "url": "https://doi.org/10.1021/acs.est.6c16005",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "EST",
-      "journal_name": "Environmental Science & Technology",
-      "title": "Methylmercury Export\nfrom Arctic Great Rivers: Magnitude,\nControls, and Implications for Arctic Budgets",
-      "abstract": "Abstract Riverine discharges are large sources of inorganic mercury (Hg) to the Arctic Ocean and atmosphere. However, data on monomethylmercury (MeHg), the main Hg species that biomagnifies in food webs, are sparsely available for Arctic rivers. Here we report a mean annual MeHg concentration across six major Arctic rivers between 2020 and 2024 of 0.06 ± 0.04 ng L–1. Riverine MeHg fluxes were significantly higher during the spring-summer thaw period (Tukey’s honest significant difference; p &lt; 0.01) compared to other seasons, and a redundancy analysis suggested MeHg fluxes are comobilized with organic matter and modulated by peatland water storage. Upscaled riverine MeHg discharges from the pan-Arctic watershed were 400 ± 36 kg y–1. Results from an updated geochemical model for the Arctic Ocean forced using Hg inputs from rivers from this study suggest direct MeHg discharges only contribute approximately 2.6% (range: 2.3–3.7%) to the MeHg reservoir in the polar mixed layer. By contrast, inorganic Hg inputs from rivers produce approximately 12% of the MeHg reservoir in the upper ocean (0–200 m), based on ranges of methylation and demethylation rates from past work. Thus, climate-driven changes in inorganic Hg loading from rivers are likely to be important determinants of future MeHg concentrations in the Arctic Ocean.",
-      "published": "2026-11-28",
-      "doi": "10.1021/acs.est.6c06101",
-      "url": "https://doi.org/10.1021/acs.est.6c06101",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [
-        "重金属与放射性"
-      ],
-      "is_microplastic": false,
-      "is_emerging_pollutant": true,
-      "microplastic_themes": [],
-      "relevance_score": 1
-    },
-    {
-      "journal": "EST",
-      "journal_name": "Environmental Science & Technology",
-      "title": "Carbon\nStorage Gain\nfrom Four Decades of Cropland\nAfforestation Offsets Half of China’s Annual Carbon Emissions",
-      "abstract": "Abstract Cropland afforestation contributes to climate change mitigation by enhancing carbon (C) sequestration. However, afforestation-induced changes in unprotected particulate organic C (POC) and persistent mineral-associated organic C (MAOC) in soils and their covariations with biomass C accumulation, stand age, and environmental factors remain unclear due to the lack of large-scale field data. Here, by combining a nationwide survey of 160 paired control and afforested stands with a literature synthesis (177 pairs) across China, we found that afforestation-induced biomass C accumulation was weakly positively correlated with changes in POC and MAOC. POC predominantly drove soil C accumulation in the early stages of afforestation, whereas MAOC progressively emerged as the dominant contributor over longer time scales. Warm and wet climates significantly amplified MAOC accumulation with increasing stand age. Over the past four decades, cropland afforestation in China increased ecosystem C storage by1.861.761.95 Pg C (mean with 5%–95% percentiles), including 0.290.230.35 Pg C in MAOC and 0.520.460.59 Pg C in POC, as well as 1.051.021.08Pg C in biomass and litter. Although four decades of cropland afforestation offset only about half of China’s annual C emissions, the increasing contribution of MAOC to the ecosystem C sink over time is expected to enhance ecosystem resilience in the face of climate warming.",
-      "published": "2026-11-28",
-      "doi": "10.1021/acs.est.6c10775",
-      "url": "https://doi.org/10.1021/acs.est.6c10775",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "EST",
-      "journal_name": "Environmental Science & Technology",
-      "title": "Identifying Driving\nFactors of Speciated Particulate-Bound\nMercury with Mercury Isotopes and Machine Learning",
-      "abstract": "Abstract Particle-bound mercury (PBM) undergoes photoreduction, deposits to land surfaces, and subsequently methylates to neurotoxic, biomagnifying methylmercury. Despite this, little is known about the characteristics and driving factors of speciated PBM. Here, we comprehensively reassess PBM speciation dynamics by integrating field observation, stable isotope analysis, and machine learning (ML). We found HgCl2 dominated PBM chemical compositions (28.82%), particularly in summer under marine air mass influence; conversely, Hg-OM (29.70%) and HgO (17.89%) peaked in winter under anthropogenic sources. Δ199Hg, a tracer of PBM photoreduction, increases significantly with water-soluble PBM speciation (HgCl2, HgBr2), solar radiation (SR), and aerosol water content (AWC) but correlates negatively with water-insoluble PBM (e.g., HgS, HgO). A ternary mixing isotope further indicates that photochemical reduction (31.65%–49.78%), direct anthropogenic emissions, and photochemical oxidation jointly regulate PBM isotopic reservoirs. Moreover, ML identifies AWC, temperature (T), aerosol Br–, pH, and NO2 as the top drivers of HgCl2 variations, whereas Na+, water-soluble organic carbon (WSOC), pH, SR, and NO3– govern HgS dynamics. The shifting importance of T for HgCl2 and HgS variations arises from seasonal anthropogenic emissions and T-dependent gas-particle partitioning. This study advances the understanding of atmospheric mercury speciation chemistry and underscores its significance in global geochemical cycling.",
-      "published": "2026-11-28",
-      "doi": "10.1021/acs.est.6c10734",
-      "url": "https://doi.org/10.1021/acs.est.6c10734",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [
-        "重金属与放射性"
-      ],
-      "is_microplastic": false,
-      "is_emerging_pollutant": true,
-      "microplastic_themes": [],
-      "relevance_score": 1
-    },
-    {
-      "journal": "EST",
-      "journal_name": "Environmental Science & Technology",
-      "title": "Formation\nand Detectability\nof Pyroplastics in Coastal\nEnvironments",
-      "abstract": "Abstract Pyroplastic is regarded as a novel variant of plastics and widespread in coastal environments. It remains a great challenge to accurately detect some of them due to their rock-like appearance and altered chemical compositions. Here, the characteristics and formation of pyroplastics were determined through field investigations in coastal environments and laboratory combustion experiments on plastics. Field investigations revealed widespread open-air burning of plastics along coastlines, generating a substantial fraction of residues that could not be identified using conventional spectroscopic methods. Laboratory combustion experiments included 14 polymer types under sand and stone conditions, while polyethylene, polyvinyl chloride, and polystyrene were selected for further real-time combustion analyses. The laboratory simulations revealed three distinct formation pathways, i.e., melting-dominated with the least weight loss of 26% (Type I), carbonization-dominated with structural alterations (Type II), and hybrid-type with concurrent melting and carbonization processes (Type III). Real-time characterization of gaseous products and solid residues revealed distinct degradation pathways for different polymers. Polyethylene primarily underwent chain scission and cyclization; polyvinyl chloride experienced dechlorination, polyene generation and carbonization with negligible melting; polystyrene depolymerized into styrene before forming minor carbonaceous byproducts. These findings indicated that retention of polymer-derived structures determines whether pyroplastics can be detected in the environment. Heavily carbonized residues without identifiable polymer signatures escape conventional detection techniques, thereby probably underestimating pyroplastic abundance in coastal settings.",
-      "published": "2026-11-28",
-      "doi": "10.1021/acs.est.6c11679",
-      "url": "https://doi.org/10.1021/acs.est.6c11679",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [
-        "微塑料"
-      ],
-      "is_microplastic": true,
-      "is_emerging_pollutant": true,
-      "microplastic_themes": [
-        "检测与表征",
-        "老化与界面过程",
-        "源头与控制"
-      ],
-      "relevance_score": 4
-    },
-    {
-      "journal": "NC",
-      "journal_name": "Nature Communications",
-      "title": "Transcriptional nodes governing diversity and effector rewiring of a plastic liver invariant natural killer T cell ecosystem",
-      "abstract": "",
-      "published": "2026-11-27",
-      "doi": "10.1038/s41467-026-78497-7",
-      "url": "https://doi.org/10.1038/s41467-026-78497-7",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "NC",
-      "journal_name": "Nature Communications",
-      "title": "Rigidity-driven molecular assembly for high-efficiency flexible perovskite/CIGS tandems",
-      "abstract": "",
-      "published": "2026-11-27",
-      "doi": "10.1038/s41467-026-79826-6",
-      "url": "https://doi.org/10.1038/s41467-026-79826-6",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "NC",
-      "journal_name": "Nature Communications",
-      "title": "Molecular basis for thermoresponsive protein condensation in plants",
-      "abstract": "",
-      "published": "2026-11-27",
-      "doi": "10.1038/s41467-026-79660-w",
-      "url": "https://doi.org/10.1038/s41467-026-79660-w",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "NC",
-      "journal_name": "Nature Communications",
-      "title": "Crystal structures of tetraketide synthase reveal the mechanistic basis for partitioning products in cannabinoid biosynthesis",
-      "abstract": "Abstract Tetraketide synthase (TKS), a plant type III polyketide synthase, catalyzes the iterative condensation of hexanoyl-CoA and three malonyl-CoAs to generate a linear tetraketide-CoA that is cyclized to olivetolic acid (OA), an essential intermediate in cannabinoid biosynthesis. TKS also produces abundant tri- and tetraketide lactones that divert flux from OA. Here, we report crystal structures of TKS in complex with mono-, di-, tri-, and tetraketide intermediates that reflect relevant catalytic states in substrate loading, chain elongation, and cyclization. Met187 acts as a dynamic steric gate governing substrate tolerance and elongation, while adjacent residues maintain intermediates in an extended, linear conformation. Ser332-mediated interactions promote lactonization through C5-O-C1 ring closure, implicating lactonization as an enzyme-controlled process. Recapture-versus-release of the tetraketide intermediate determines whether linear or cyclized products are formed. These findings establish a framework for engineering TKS variants with improved OA production and advance chemoenzymatic methods for producing cannabinoids and structurally diverse polyketides.",
-      "published": "2026-11-27",
-      "doi": "10.1038/s41467-026-79495-5",
-      "url": "https://doi.org/10.1038/s41467-026-79495-5",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "EST",
-      "journal_name": "Environmental Science & Technology",
-      "title": "Field-Scale Dynamics\nof Pathogen Indicators, Toxic\nCyanobacteria, and Antibiotic Resistance Genes in Wastewater Reservoir-Irrigated\nProduce",
-      "abstract": "Abstract Treated wastewater (TWW) irrigation is essential for agriculture in arid and semiarid regions. However, it may introduce microbial contaminants, including antimicrobial resistance (AMR) determinants, to crops, resulting in food safety risks. This study holistically assessed the transfer of pathogens and AMRs from TWW to irrigated crops under field conditions. Five reservoir-stored water sources of varying quality and eight corresponding crops were explored. Samples were analyzed directly and following copiotrophic enrichment to underscore viable pathogen indicators. Cultivation of total and cefotaxime-resistant coliforms and E. coli was used to evaluate pathogen and AMR levels. Concomitantly, pathogen indicators, bacteriophages, and antibiotic resistance genes (ARGs) were analyzed in selected low- and high-quality water sources and associated crops by using shotgun metagenomics. Coliforms were detected in nearly all samples, whereas cefotaxime-resistant coliforms were confined to lower-quality water. Enrichment-based metagenomics improved the detection of low-abundance, clinically relevant targets, highlighting its value for surveillance. Microbial contamination in water decreased with increasing treatment, but this trend was not reflected in the crops. Elevated Microcystis loads and microcystin-encoding genes in one water profile highlighted the potential risks of effluent storage reservoirs. Although water quality moderately influenced crop resistomes, minimal associations were observed among waterborne pathogens, ARGs, and produce, suggesting additional sources of contamination.",
-      "published": "2026-11-27",
-      "doi": "10.1021/acs.est.6c06125",
-      "url": "https://doi.org/10.1021/acs.est.6c06125",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [
-        "药物与个人护理品"
-      ],
-      "is_microplastic": false,
-      "is_emerging_pollutant": true,
-      "microplastic_themes": [],
-      "relevance_score": 1
-    },
-    {
-      "journal": "EST",
-      "journal_name": "Environmental Science & Technology",
-      "title": "Enabling\nMachine-Based Relationship Discovery between\nExposures, Biomarkers, and Clinical Outcomes",
-      "abstract": "Abstract Causal assessments in environmental health as exemplified by the U.S. EPA’s Integrated Science Assessments (ISAs) require reconciling toxicological and epidemiological evidence expressed in incompatible vocabularies and in quantitative terms. Ontologies, knowledge graphs, collaborative wikis, and large language models each address part of this problem, but there is a need for support for machine-based reasoning over exposure–biomarker–outcome relationships together with uncertainty. Working from the chapter of the PM2.5 ISA covering respiratory associations, a group spanning toxicology, exposure science, epidemiology, and biomedical informatics mapped each element of an exposure-to-outcome conceptual model onto existing semantic resources. There is sufficient coverage across exposures, molecular initiating events, phenotypes, and diseases and their relevant biomarkers; however, what is missing is the capacity to attach effect estimates, uncertainty intervals, study design, at-risk population, and provenance to the relationships among them. A path forward is an ontology-grounded probabilistic knowledge graph, populated by supervised machine-assisted extraction and curated by the domain community. We propose testable pilots, each with explicit validation against the PM2.5 ISA and each executable within a single assessment cycle.",
-      "published": "2026-11-27",
-      "doi": "10.1021/acs.est.6c04598",
-      "url": "https://doi.org/10.1021/acs.est.6c04598",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "EST",
-      "journal_name": "Environmental Science & Technology",
-      "title": "Leveraging\nCity-Level Transmission Hubs of Water Scarcity\nRisk to Reduce Potential Economic Losses",
-      "abstract": "Abstract Water scarcity not only causes potential local economic losses but also poses risks to supply chains, known as the virtual water scarcity risk (VWSR). While previous research has identified major sources and sinks of VWSRs, the transmission hubs that mediate this risk remain underexplored. This study uncovers sector-wise VWSR transmission hubs at the city level in China from 2012 to 2017 using a structural-path-based betweenness approach. The results show that VWSR transmission hubs are predominantly located in East China, particularly in Suzhou, Hefei, and Nanjing. The sectors of food and tobacco processing, chemical products, textiles, and agriculture are identified as dominant transmission hubs. Improving the production efficiency of these hubs effectively weakens the VWSR transmission, reducing associated potential supply chain economic losses by 18%. Combined interventions targeting transmission hubs, risk sources, and sinks reduce potential supply chain economic losses by 30%. At the regional level, hub-targeted interventions achieve widespread VWSR reductions, whereas sink-targeted supply chain reallocation produces a limited national reduction and even increases VWSR in some regions. This study proposes a city-targetable policy lever of transmission hubs for reducing resource scarcity risks and enhancing supply chain resilience.",
-      "published": "2026-11-27",
-      "doi": "10.1021/acs.est.6c09403",
-      "url": "https://doi.org/10.1021/acs.est.6c09403",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "EST",
-      "journal_name": "Environmental Science & Technology",
-      "title": "Integrated Eco-Efficiency\nof Residential Cooling in\nDengue-Prone Climates",
-      "abstract": "Abstract Rising use of room air conditioners (RACs) in dengue-endemic tropical Asia changes both household energy demand and indoor conditions relevant to dengue transmission, creating a trade-off that appliance-centered life-cycle assessment does not capture. We developed an integrated annual eco-efficiency (IAEE) metric that combines annualized private costs, life-cycle environmental externalities, vector-control costs, and modeled dengue-hospitalization costs at the household scale. A mechanistic transmission model estimated the dengue indoor basic reproduction number across eight cities; machine-learning analysis of observed dengue records provided an independent epidemiological check on the modeled temperature response. In the modeled scenarios, raising RAC set points above approximately 24 °C reduced cooling-related impacts but increased estimated dengue burden in a city-specific manner, whereas lower set points reduced modeled transmission at greater energy and environmental cost. At 24 °C, decentralized-solar RAC scenarios reduced annual environmental costs by 74–91% relative to national-grid RAC scenarios, although private-cost advantages over naturally ventilated configurations occurred only in selected cities. The results identify a city-dependent transition region near 24 °C rather than a universal optimum, with magnitudes subject to the reported 2.5th–97.5th percentile uncertainty intervals.",
-      "published": "2026-11-27",
-      "doi": "10.1021/acs.est.5c15922",
-      "url": "https://doi.org/10.1021/acs.est.5c15922",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "EST",
-      "journal_name": "Environmental Science & Technology",
-      "title": "Transmembrane Bicarbonate-Regulated\nSelective Chloride\nActivation for Sustainable Photoelectrochemical Saline Wastewater\nTreatment with Energy Recovery",
-      "abstract": "Abstract Photoelectrochemical (PEC) systems offer a promising low-carbon option for saline wastewater treatment coupled with energy recovery, yet their practical application is hindered by redox interference and disinfection byproduct (DBP) formation. Here, we present a transmembrane bicarbonate-regulated two-chamber PEC system separated by an anion-exchange membrane to mitigate redox interference, employing a NiB-Bi1–xVO4 photoanode for saline wastewater treatment and a SnOx-Cu2O photocathode for CO2 reduction and H2 evolution. Within 60 min, the system removes 89.4% of COD and completely eliminates ammonia-N, micropollutants, and E. coli, meeting local discharge standards, while generating 285.0 μmol CO, 185.8 μmol H2, and 50.2 μmol formate. Mechanistic studies reveal that bicarbonate serves not only as the supporting electrolyte at the cathode but also as an anodic radical regulator that redirects chloride activation from Cl2•– toward ClO•-domination, thereby promoting deep oxidation and reducing DBP formation by 63.1% compared to the bicarbonate-free condition. The system maintains good performance during real saline wastewater treatment, with sustained pollutant removal and continued cathodic product generation over 10 cycles. Overall, this work establishes a transmembrane bicarbonate-regulated strategy that couples anodic ClO•-dominated contaminant oxidation with cathodic valuable product generation, offering a design principle for sustainable wastewater treatment.",
-      "published": "2026-11-27",
-      "doi": "10.1021/acs.est.6c15871",
-      "url": "https://doi.org/10.1021/acs.est.6c15871",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "EST",
-      "journal_name": "Environmental Science & Technology",
-      "title": "Decoupling\nPhysical Effects in the Interfacial Polymerization\nof Polyamide Membranes",
-      "abstract": "Abstract Interfacial polymerization (IP) is widely used to fabricate thin films, including polyamide (PA) for reverse osmosis (RO) desalination membranes. In this process, m-phenylenediamine (MPD) diffuses across a liquid–liquid interface into the organic phase and reacts exothermically with trimesoyl chloride (TMC) to form a thin film. Because common additives simultaneously affect monomer transport and interfacial tension (IFT), isolating the physical parameters governing interfacial instability, film morphology, and membrane formation remains challenging. Here, we decouple these parameters by comparing two common additives, sodium dodecyl sulfate (SDS) and ethyl acetate (EA), at concentrations that yield identical IFT, thereby creating comparable initial susceptibility to instability but distinct MPD transport rates. UV–vis measurements show that EA-modulated IP significantly enhances MPD transport, while particle tracking via confocal microscopy reveals stronger interfacial instabilities. Accordingly, EA-modulated IP produces more crumpled surfaces than SDS-modulated IP, consistent with an established instability-morphology phase diagram, demonstrating that polymerization rate alone can drive the system from stable to unstable regimes. These morphological changes translate into membrane performance, with EA-modified membranes exhibiting higher water permeance without compromising salt rejection. Overall, this work establishes a systematic framework for decoupling physical attributes governing IP and a strategy for rationally leveraging additives to control film morphology and membrane performance.",
-      "published": "2026-11-26",
-      "doi": "10.1021/acs.est.6c10661",
-      "url": "https://doi.org/10.1021/acs.est.6c10661",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "EST",
-      "journal_name": "Environmental Science & Technology",
-      "title": "Apparent\nDistribution of Per- and Polyfluoroalkyl\nSubstances between Serum and Cerebrospinal Fluid: Influencing Factors\nand Potential Neurotoxic Implications",
-      "abstract": "Abstract The apparent serum-to-CSF distribution of per- and polyfluoroalkyl substances (PFAS) across the blood–cerebrospinal fluid barrier (BCSFB) and the factors governing this process remain poorly understood in humans, particularly in relation to their potential neurotoxic mechanisms. This study quantified 52 PFAS in 173 paired human serum and cerebrospinal fluid (CSF) samples. Apparent serum-to-CSF distribution ratios (RCSF/serum) ranged from 0.081 to 1.173. Perfluorobutanoic acid (PFBA) exhibited a relatively high RCSF/serum, while perfluoroalkyl carboxylic acids showed an approximately U-shaped distribution pattern with increasing carbon chain length, suggesting short-chain PFAS warrant as much attention as long-chain PFAS. The group-specific correlation analyses suggested that molecular weight, lipophilicity, HSA binding, and interactions with transporters were potentially important factors shaping the apparent serum-to-CSF distribution of PFAS. Furthermore, network toxicology prioritized the peroxisome proliferator-activated receptor (PPAR) signaling pathway, and in vitro experiments showed that perfluorooctanoic acid and PFBA altered PPARα and PPARβ/δ protein expression, indicating potential PPAR-related responses in neuronal cells. These findings provide new human evidence for refining PFAS substitution strategies and advance our understanding of PFAS distribution in the CSF and potential neurotoxic implications.",
-      "published": "2026-11-26",
-      "doi": "10.1021/acs.est.6c08503",
-      "url": "https://doi.org/10.1021/acs.est.6c08503",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [
-        "PFAS"
-      ],
-      "is_microplastic": false,
-      "is_emerging_pollutant": true,
-      "microplastic_themes": [],
-      "relevance_score": 1
-    },
-    {
-      "journal": "EST",
-      "journal_name": "Environmental Science & Technology",
-      "title": "MoodTOX:\nA Multiscale Interpretable Graph Neural Network\nfor Out-of-Distribution Multiorgan Toxicity Prediction",
-      "abstract": "Abstract Expanding chemical production, application and environmental discharge raise multiorgan toxic risks originating from emerging contaminants and complicate precise toxicity prediction. Emerging computational toxicology models enable large-scale toxicity screening but suffer from distribution-shift-induced spurious correlations that impair out-of-distribution generalization and substructure toxicity attribution. Here, we present MoodTOX, a multiorgan molecular out-of-distribution toxicity prediction framework tailored to address this challenge. MoodTOX quantifies distributional heterogeneity across molecular structures and physicochemical properties and extracts stable toxicity-related features, thereby reducing model reliance on distribution-specific spurious correlations. It also reveals key structural contributions at chemical bond, atom and molecular-fragment levels to improve out-of-distribution generalization and interpretability. We validate MoodTOX by using public benchmark data sets alongside our self-curated multiorgan toxicity data set (&gt;280,000 chemicals). It achieves mean AUC values ranging from 0.932 to 0.960 for respiratory toxicity, nephrotoxicity, hepatotoxicity, and hERG inhibition. On matched compounds retained within MoodTOX’s high-confidence applicability domain, MoodTOX achieved an average accuracy of 89.2% across four external validation data sets, corresponding to a 23.6% relative improvement over existing online prediction tools within these evaluated subsets. Through data curation, we further construct an external candidate library containing plastic additives, and establish a multiorgan toxicity screening strategy to identify potentially high-risk compounds. Ultimately, MoodTOX and its online prediction platform support high-accuracy early risk warning, priority screening and structural-mechanism interpretation of toxic hazards originating from emerging pollutants.",
-      "published": "2026-11-26",
-      "doi": "10.1021/acs.est.6c09774",
-      "url": "https://doi.org/10.1021/acs.est.6c09774",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [
-        "新污染物综合"
-      ],
-      "is_microplastic": false,
-      "is_emerging_pollutant": true,
-      "microplastic_themes": [],
-      "relevance_score": 1
-    },
-    {
-      "journal": "EST",
-      "journal_name": "Environmental Science & Technology",
-      "title": "Biological Soil\nCrusts Drive Microbial Community Assembly,\nMineral Weathering, and Soil Organic Matter Stabilization in Iron\nOre Tailings",
-      "abstract": "Abstract Mineral weathering and soil organic matter (OM) stabilization are critical to the eco-engineering of soil formation in iron (Fe) ore tailings for sustainable rehabilitation. Biological soil crusts (BSCs) are recognized as pioneer communities during early pedogenesis, yet their establishment in tailings and their roles in driving mineral weathering and OM stabilization remain poorly understood. Here, we investigated the establishment of two BSCs, i.e., Leucobryum glaucum (LG) and Timmiella diminuta (TD), in Fe ore tailings and their functions in microbial community development, mineral weathering, and OM stabilization in a 56-day microcosm experiment. Both BSCs established visible crust cover and shaped microbial community composition toward heterotrophic and nitrogen-cycling taxa. BSC colonization lowered tailing pH from &gt;8.8 to &lt;8.5 and reduced electrical conductivity (EC) from &gt;900 to &lt;680 μS cm–1 under exogenous OM addition. Compared to uncolonized controls, BSC colonization improved OM accumulation in the form of particulate OM (POM), and LG colonization particularly enhanced OM stabilization through mineral-associated OM (MAOM) formation in tailings. This MAOM formation was underpinned by BSC-driven weathering of primary Fe-bearing phyllosilicates into secondary Fe/Al minerals, which heterogeneously trapped OM at the submicron scale, as revealed by nanoscale secondary ion mass spectrometry (NanoSIMS). Collectively, our findings demonstrate that BSCs drive coupled microbial community development, OM formation, and mineral-mediated stabilization during early tailings pedogenesis, providing mechanistic insights for harnessing BSCs in mine site rehabilitation.",
-      "published": "2026-11-26",
-      "doi": "10.1021/acs.est.6c12275",
-      "url": "https://doi.org/10.1021/acs.est.6c12275",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "EST",
-      "journal_name": "Environmental Science & Technology",
-      "title": "Enhanced Droplet-Mode\nBrown Carbon Formation at High\nRelative Humidity in Urban Beijing: Size-Resolved Chromophore Evidence\nfor Aqueous Processing and Its Radiative Impacts",
-      "abstract": "Abstract Atmospheric brown carbon (BrC) affects radiative forcing, yet how relative humidity (RH) modulates its size-dependent effects remains unclear. We conducted size-resolved measurements in urban Beijing during winter-early spring to investigate how RH modulates BrC size distributions, chromophore composition, and optical properties. Results show that the geometric mean diameter (GMD) of water-soluble BrC (WS-BrC) increased from ∼0.45 μm at low RH (≤40%) to ∼0.80 μm at high RH (≥60%), with less growth for water-insoluble BrC (WI-BrC). This growth was driven by an increased droplet-mode contribution (from ∼45% to ∼80%), and WS-BrC grew 1.6 times faster than WI-BrC. Chromophore analysis links this to aqueous processing: chromophores associated with aqueous formation pathways─nitrosalicylic acids, N-heterocyclics, and nitrocatechols─increased 13.2-, 9.8-, and 7.1-fold in droplet mode at high RH, versus 2.0–3.1-fold for primary emission chromophores. Mie calculations show that the RH-induced GMD shift moves WS-BrC into the steepest declining region of the single scattering albedo (SSA)–size curve, where size growth dominates the decrease of SSA and far outweighs the contribution of composition changes, implying stronger heating under humid conditions. These findings identify RH as a key modulator of BrC size distributions and optical properties via aqueous processing, highlighting the need for size- and RH-resolved BrC in climate models.",
-      "published": "2026-11-26",
-      "doi": "10.1021/acs.est.6c10550",
-      "url": "https://doi.org/10.1021/acs.est.6c10550",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "EST",
-      "journal_name": "Environmental Science & Technology",
-      "title": "Shifts in Bacteria–DOM\nInteractions Accompany\nChanges in Methane Emissions with Weakening Glacial Influence in Proglacial\nLakes",
-      "abstract": "Abstract Proglacial lakes formed by glacial retreat are increasing in number and may feed back on climate change if they contribute to aquatic greenhouse gas emissions. However, this potential feedback depends on how microbial processing of dissolved organic matter (DOM) responds to climate change-related processes, such as weakening glacial influence, and on the potential consequences of these responses for methane (CH4) emissions. We investigated nine proglacial lakes on the Qinghai–Tibet Plateau to characterize bacterial communities and DOM pools along a gradient of weakening glacial influence, and to assess how shifts in bacteria–DOM interactions are associated with CH4 emissions. We found that bacterial community assembly and DOM assembly were decoupled, with different responses to the same environmental pressures. With weakening glacial influence, the DOM pool in proglacial lakes may increasingly comprise relatively recalcitrant DOM components. Meanwhile, DOM production or transformation may become less dependent on specific bacteria–DOM interactions, while DOM degradation becomes increasingly specialized. Together, these shifts could favor the accumulation of substrates for methanogenesis and were associated with changes in methanogenic community composition and reduced potential resource competition between methanogens and bacteria, which may contribute to higher CH4 emissions from proglacial lakes. These findings reveal associations between weakening glacial influence and shifts in microbial carbon processing, providing new insights into potential climate feedbacks from expanding proglacial lakes.",
-      "published": "2026-11-26",
-      "doi": "10.1021/acs.est.6c05672",
-      "url": "https://doi.org/10.1021/acs.est.6c05672",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "EST",
-      "journal_name": "Environmental Science & Technology",
-      "title": "How to Be More Effective\nin Supporting Evidence-Informed\nDecision-Making for Sustainable Development",
-      "abstract": "Abstract It is widely accepted that the 2030 target for achievement of the Sustainable Development Goals (SDGs) will not be met, largely because of the failure to translate scientific knowledge into policy, governance, and action at scale. Strengthening science-policy interfaces (SPIs) has been identified as a key measure for the mobilization of science for sustainable development. Effective SPIs rely on scientists and engineers to provide scientific knowledge as an input for evidence-based decision-making. Whether scientists and engineers act individually or collectively, their SPI engagement reflects the incentives and support of the system in which they are embedded (i.e., for academic scientists, the institutions of higher education and research, and funding agencies). Thus, systemic changes are needed to increase the extent and effectiveness of individual and collective SPI engagement and to make science-policy interfaces more transformative. Within the research and education sector, such changes would include reforming research assessment to incentivize SPI engagement; targeted training in SPI skills; and providing incentives, training, and support to promote knowledge coproduction. Additional changes, such as strengthening knowledge brokering capacities and SPI advisory mechanisms and aligning SPIs with transformative change goals, would extend beyond the research and education sector, necessitating coproductive engagement with actors in the policy sector.",
-      "published": "2026-11-26",
-      "doi": "10.1021/acs.est.6c13215",
-      "url": "https://doi.org/10.1021/acs.est.6c13215",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
     }
   ],
   "digest": {
-    "pollutant_count": 13,
-    "microplastic_count": 5,
+    "pollutant_count": 6,
+    "microplastic_count": 4,
     "pollutant_articles": [
       {
         "doi": "10.1016/j.jhazmat.2026.144289",
@@ -1095,139 +437,38 @@
         ],
         "microplastic_themes": [],
         "url": "https://doi.org/10.1016/j.jhazmat.2026.144268"
-      },
-      {
-        "doi": "10.1021/acs.est.6c11416",
-        "title_zh": "",
-        "journal": "EST",
-        "published": "2026-11-28",
-        "pollutant_categories": [
-          "药物与个人护理品"
-        ],
-        "microplastic_themes": [],
-        "url": "https://doi.org/10.1021/acs.est.6c11416"
-      },
-      {
-        "doi": "10.1021/acs.est.6c06101",
-        "title_zh": "",
-        "journal": "EST",
-        "published": "2026-11-28",
-        "pollutant_categories": [
-          "重金属与放射性"
-        ],
-        "microplastic_themes": [],
-        "url": "https://doi.org/10.1021/acs.est.6c06101"
-      },
-      {
-        "doi": "10.1021/acs.est.6c10734",
-        "title_zh": "",
-        "journal": "EST",
-        "published": "2026-11-28",
-        "pollutant_categories": [
-          "重金属与放射性"
-        ],
-        "microplastic_themes": [],
-        "url": "https://doi.org/10.1021/acs.est.6c10734"
-      },
-      {
-        "doi": "10.1021/acs.est.6c11679",
-        "title_zh": "",
-        "journal": "EST",
-        "published": "2026-11-28",
-        "pollutant_categories": [
-          "微塑料"
-        ],
-        "microplastic_themes": [
-          "检测与表征",
-          "老化与界面过程",
-          "源头与控制"
-        ],
-        "url": "https://doi.org/10.1021/acs.est.6c11679"
-      },
-      {
-        "doi": "10.1021/acs.est.6c06125",
-        "title_zh": "",
-        "journal": "EST",
-        "published": "2026-11-27",
-        "pollutant_categories": [
-          "药物与个人护理品"
-        ],
-        "microplastic_themes": [],
-        "url": "https://doi.org/10.1021/acs.est.6c06125"
-      },
-      {
-        "doi": "10.1021/acs.est.6c08503",
-        "title_zh": "",
-        "journal": "EST",
-        "published": "2026-11-26",
-        "pollutant_categories": [
-          "PFAS"
-        ],
-        "microplastic_themes": [],
-        "url": "https://doi.org/10.1021/acs.est.6c08503"
-      },
-      {
-        "doi": "10.1021/acs.est.6c09774",
-        "title_zh": "",
-        "journal": "EST",
-        "published": "2026-11-26",
-        "pollutant_categories": [
-          "新污染物综合"
-        ],
-        "microplastic_themes": [],
-        "url": "https://doi.org/10.1021/acs.est.6c09774"
       }
     ],
     "writing_brief": {
-      "date": "2026-11-29",
-      "overview": "本周共整理 13 篇新污染物相关文献，其中微塑料 5 篇。研究热点集中在「老化与界面过程」，建议优先从微塑料日常暴露、环境归趋或健康风险角度组织写作。",
+      "date": "2026-11-30",
+      "overview": "本周共整理 6 篇新污染物相关文献，其中微塑料 4 篇。研究热点集中在「老化与界面过程」，建议优先从微塑料日常暴露、环境归趋或健康风险角度组织写作。",
       "stats": {
-        "total_pollutant": 13,
-        "microplastic": 5,
+        "total_pollutant": 6,
+        "microplastic": 4,
         "categories": {
-          "重金属与放射性": 4,
-          "微塑料": 5,
+          "重金属与放射性": 2,
+          "微塑料": 4,
           "纳米材料": 1,
-          "PFAS": 2,
-          "药物与个人护理品": 2,
-          "新污染物综合": 1
+          "PFAS": 1
         },
         "microplastic_themes": {
           "生态效应": 1,
-          "老化与界面过程": 3,
-          "毒性与健康风险": 2,
-          "检测与表征": 1,
-          "源头与控制": 1
+          "老化与界面过程": 2,
+          "毒性与健康风险": 2
         }
       },
       "hot_themes": [
         {
-          "theme": "重金属与放射性",
-          "category": "重金属与放射性",
-          "article_count": 4,
-          "heat_level": "高",
-          "sample_titles": [
-            "Spatially heterogeneous linear covariation of arsenic- fluoride in the Yellow Ri",
-            "Inhibitory effects of polyethylene microplastics on biochar-mediated cadmium imm",
-            "Methylmercury Export\nfrom Arctic Great Rivers: Magnitude,\nControls, and Implicat"
-          ],
-          "writing_angles": [
-            "新污染物周报：重金属与放射性 为何成为近期研究焦点？（本周已有 4 篇相关论文，话题热度较高）",
-            "跨期刊观察：JHM 最新论文传递了怎样的研究风向？"
-          ]
-        },
-        {
           "theme": "微塑料 · 老化与界面过程",
           "category": "微塑料",
-          "article_count": 3,
+          "article_count": 2,
           "heat_level": "高",
           "sample_titles": [
             "Freeze-thaw aging enhances microplastic phytotoxicity in rice via root metabolis",
-            "Aging-dependent pathogen loading and intestinal toxicity discrepancies between p",
-            "Formation\nand Detectability\nof Pyroplastics in Coastal\nEnvironments"
+            "Aging-dependent pathogen loading and intestinal toxicity discrepancies between p"
           ],
           "writing_angles": [
-            "从老化与界面过程切入：最新研究揭示了哪些容易被忽视的风险？（本周已有 3 篇相关论文，话题热度较高）",
+            "从老化与界面过程切入：最新研究揭示了哪些容易被忽视的风险？",
             "对比JHM最新成果：老化与界面过程研究正在发生哪些范式转变？",
             "写给非专业读者：aging到底意味着什么，我们该如何理解？"
           ]
@@ -1248,38 +489,24 @@
           ]
         },
         {
-          "theme": "PFAS",
-          "category": "PFAS",
+          "theme": "重金属与放射性",
+          "category": "重金属与放射性",
           "article_count": 2,
-          "heat_level": "中",
+          "heat_level": "高",
           "sample_titles": [
-            "Field-deployable sensors for PFAS detection: Current advances, emerging trends, ",
-            "Apparent\nDistribution of Per- and Polyfluoroalkyl\nSubstances between Serum and C"
+            "Spatially heterogeneous linear covariation of arsenic- fluoride in the Yellow Ri",
+            "Inhibitory effects of polyethylene microplastics on biochar-mediated cadmium imm"
           ],
           "writing_angles": [
-            "PFAS 研究新进展：PFAS——公众最需要知道什么？",
-            "从实验室到现实：最新 PFAS 毒性/归趋研究如何影响治理逻辑？"
-          ]
-        },
-        {
-          "theme": "药物与个人护理品",
-          "category": "药物与个人护理品",
-          "article_count": 2,
-          "heat_level": "中",
-          "sample_titles": [
-            "Scalable\nCatalytic Ceramic Membranes with Descriptor-Guided\nElectronic Coordinat",
-            "Field-Scale Dynamics\nof Pathogen Indicators, Toxic\nCyanobacteria, and Antibiotic"
-          ],
-          "writing_angles": [
-            "水环境中的隐形杀手：药物与个人护理品 研究热点解读",
-            "消毒副产物 + 新污染物：管网末端正在发生什么化学反应？"
+            "新污染物周报：重金属与放射性 为何成为近期研究焦点？",
+            "跨期刊观察：JHM 最新论文传递了怎样的研究风向？"
           ]
         },
         {
           "theme": "微塑料 · 生态效应",
           "category": "微塑料",
           "article_count": 1,
-          "heat_level": "中",
+          "heat_level": "高",
           "sample_titles": [
             "Biofilm-mediated accumulation and release of microplastics and nanoplastics in p"
           ],
@@ -1290,40 +517,38 @@
           ]
         },
         {
-          "theme": "微塑料 · 检测与表征",
-          "category": "微塑料",
+          "theme": "纳米材料",
+          "category": "纳米材料",
           "article_count": 1,
           "heat_level": "中",
           "sample_titles": [
-            "Formation\nand Detectability\nof Pyroplastics in Coastal\nEnvironments"
+            "Biofilm-mediated accumulation and release of microplastics and nanoplastics in p"
           ],
           "writing_angles": [
-            "从检测与表征切入：最新研究揭示了哪些容易被忽视的风险？",
-            "对比EST最新成果：检测与表征研究正在发生哪些范式转变？",
-            "写给非专业读者：detection到底意味着什么，我们该如何理解？"
+            "新污染物周报：纳米材料 为何成为近期研究焦点？",
+            "跨期刊观察：JHM 最新论文传递了怎样的研究风向？"
           ]
         },
         {
-          "theme": "微塑料 · 源头与控制",
-          "category": "微塑料",
+          "theme": "PFAS",
+          "category": "PFAS",
           "article_count": 1,
           "heat_level": "中",
           "sample_titles": [
-            "Formation\nand Detectability\nof Pyroplastics in Coastal\nEnvironments"
+            "Field-deployable sensors for PFAS detection: Current advances, emerging trends, "
           ],
           "writing_angles": [
-            "从源头与控制切入：最新研究揭示了哪些容易被忽视的风险？",
-            "对比EST最新成果：源头与控制研究正在发生哪些范式转变？",
-            "写给非专业读者：retention到底意味着什么，我们该如何理解？"
+            "PFAS 研究新进展：PFAS——公众最需要知道什么？",
+            "从实验室到现实：最新 PFAS 毒性/归趋研究如何影响治理逻辑？"
           ]
         }
       ],
       "microplastic_summary": {
-        "count": 5,
+        "count": 4,
         "top_themes": [
           {
             "theme": "老化与界面过程",
-            "count": 3
+            "count": 2
           },
           {
             "theme": "毒性与健康风险",
@@ -1331,14 +556,6 @@
           },
           {
             "theme": "生态效应",
-            "count": 1
-          },
-          {
-            "theme": "检测与表征",
-            "count": 1
-          },
-          {
-            "theme": "源头与控制",
             "count": 1
           }
         ],
@@ -1349,28 +566,12 @@
           "【综合】Inhibitory effects of polyethylene microplastics on biochar-"
         ],
         "recommended_angles": [
-          "从老化与界面过程切入：最新研究揭示了哪些容易被忽视的风险？（本周已有 5 篇相关论文，话题热度较高）",
+          "从老化与界面过程切入：最新研究揭示了哪些容易被忽视的风险？（本周已有 4 篇相关论文，话题热度较高）",
           "对比JHM最新成果：老化与界面过程研究正在发生哪些范式转变？",
           "写给非专业读者：微塑料到底意味着什么，我们该如何理解？"
         ]
       },
       "daily_picks": [
-        {
-          "title_zh": "Formation\nand Detectability\nof Pyroplastics in Coastal\nEnvironments",
-          "journal": "EST",
-          "published": "2026-11-28",
-          "categories": [
-            "微塑料"
-          ],
-          "microplastic_themes": [
-            "检测与表征",
-            "老化与界面过程",
-            "源头与控制"
-          ],
-          "why_write": "命中微塑料热点（微塑料/检测与表征、老化与界面过程），具备科普/评论写作价值",
-          "suggested_angle": "从检测与表征切入：最新研究揭示了哪些容易被忽视的风险？",
-          "url": "https://doi.org/10.1021/acs.est.6c11679"
-        },
         {
           "title_zh": "Biofilm-mediated accumulation and release of microplastics and nanoplastics in potable water pipes: experiments and kinetic modeling",
           "journal": "JHM",
@@ -1428,6 +629,18 @@
           "why_write": "命中微塑料热点（微塑料/），具备科普/评论写作价值",
           "suggested_angle": "从微塑料切入：最新研究揭示了哪些容易被忽视的风险？",
           "url": "https://doi.org/10.1016/j.jhazmat.2026.144268"
+        },
+        {
+          "title_zh": "Spatially heterogeneous linear covariation of arsenic- fluoride in the Yellow River, the world’s most turbid river: Isotopic insights",
+          "journal": "JHM",
+          "published": "2026-12-01",
+          "categories": [
+            "重金属与放射性"
+          ],
+          "microplastic_themes": [],
+          "why_write": "命中新污染物热点（重金属与放射性），具备科普/评论写作价值",
+          "suggested_angle": "新污染物周报：重金属与放射性 为何成为近期研究焦点？",
+          "url": "https://doi.org/10.1016/j.jhazmat.2026.144289"
         }
       ]
     }
