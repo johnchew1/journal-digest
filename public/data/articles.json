@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T14:40:25Z",
+  "updated_at": "2026-12-19T13:50:55Z",
   "journals": {
     "NC": {
       "name": "Nature Communications",
@@ -52,6 +52,22 @@
     {
       "journal": "JHM",
       "journal_name": "Journal of Hazardous Materials",
+      "title": "Binary nanofiber membranes based on enhanced oil-water dual-channels by inverse piezoelectric effect for efficient wastewater treatment",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144397",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144397",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
       "title": "Unraveling transient Mn(V) chemistry in permanganate-based oxidation systems through selective discrimination from Mn(VI)",
       "abstract": "",
       "published": "2027-01-01",
@@ -68,11 +84,11 @@
     {
       "journal": "JHM",
       "journal_name": "Journal of Hazardous Materials",
-      "title": "Binary nanofiber membranes based on enhanced oil-water dual-channels by inverse piezoelectric effect for efficient wastewater treatment",
+      "title": "Spatially heterogeneous groundwater nitrate responses and potential mobilization of vadose-zone legacy nitrate under ecological water replenishment",
       "abstract": "",
       "published": "2027-01-01",
-      "doi": "10.1016/j.jhazmat.2026.144397",
-      "url": "https://doi.org/10.1016/j.jhazmat.2026.144397",
+      "doi": "10.1016/j.jhazmat.2026.144523",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144523",
       "title_zh": "",
       "abstract_zh": "（暂无摘要）",
       "pollutant_categories": [],
@@ -80,6 +96,24 @@
       "is_emerging_pollutant": false,
       "microplastic_themes": [],
       "relevance_score": 0
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "Attenuating the mobility and pathogenic risks of manure-derived antibiotic resistance genes across the soil-plant continuum: Thermophilic composting as a critical upstream intervention",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144459",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144459",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [
+        "药物与个人护理品"
+      ],
+      "is_microplastic": false,
+      "is_emerging_pollutant": true,
+      "microplastic_themes": [],
+      "relevance_score": 1
     },
     {
       "journal": "JHM",
@@ -115,40 +149,6 @@
       "is_emerging_pollutant": true,
       "microplastic_themes": [],
       "relevance_score": 2
-    },
-    {
-      "journal": "JHM",
-      "journal_name": "Journal of Hazardous Materials",
-      "title": "Attenuating the mobility and pathogenic risks of manure-derived antibiotic resistance genes across the soil-plant continuum: Thermophilic composting as a critical upstream intervention",
-      "abstract": "",
-      "published": "2027-01-01",
-      "doi": "10.1016/j.jhazmat.2026.144459",
-      "url": "https://doi.org/10.1016/j.jhazmat.2026.144459",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [
-        "药物与个人护理品"
-      ],
-      "is_microplastic": false,
-      "is_emerging_pollutant": true,
-      "microplastic_themes": [],
-      "relevance_score": 1
-    },
-    {
-      "journal": "JHM",
-      "journal_name": "Journal of Hazardous Materials",
-      "title": "Spatially heterogeneous groundwater nitrate responses and potential mobilization of vadose-zone legacy nitrate under ecological water replenishment",
-      "abstract": "",
-      "published": "2027-01-01",
-      "doi": "10.1016/j.jhazmat.2026.144523",
-      "url": "https://doi.org/10.1016/j.jhazmat.2026.144523",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
     },
     {
       "journal": "JHM",
@@ -235,6 +235,22 @@
       "is_emerging_pollutant": true,
       "microplastic_themes": [],
       "relevance_score": 1
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "Cu(II) promotes Pseudomonas putida MnB1-mediated Tl(I) immobilization through stringent-response-associated metabolic reallocation and enhanced enzymatic Mn(II) oxidation",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144532",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144532",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
     },
     {
       "journal": "JHM",
@@ -339,30 +355,11 @@
       "is_emerging_pollutant": false,
       "microplastic_themes": [],
       "relevance_score": 0
-    },
-    {
-      "journal": "JHM",
-      "journal_name": "Journal of Hazardous Materials",
-      "title": "Combined effects of PVC micro-nanoplastics (MNPs) and environmental pollutants (EPs) on lettuce and wheat: Mechanistic insights and food safety implications",
-      "abstract": "",
-      "published": "2027-01-01",
-      "doi": "10.1016/j.jhazmat.2026.144321",
-      "url": "https://doi.org/10.1016/j.jhazmat.2026.144321",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [
-        "微塑料",
-        "纳米材料"
-      ],
-      "is_microplastic": true,
-      "is_emerging_pollutant": true,
-      "microplastic_themes": [],
-      "relevance_score": 2
     }
   ],
   "digest": {
-    "pollutant_count": 10,
-    "microplastic_count": 3,
+    "pollutant_count": 9,
+    "microplastic_count": 2,
     "pollutant_articles": [
       {
         "doi": "10.1016/j.jhazmat.2026.144372",
@@ -376,6 +373,17 @@
         "url": "https://doi.org/10.1016/j.jhazmat.2026.144372"
       },
       {
+        "doi": "10.1016/j.jhazmat.2026.144459",
+        "title_zh": "",
+        "journal": "JHM",
+        "published": "2027-01-01",
+        "pollutant_categories": [
+          "药物与个人护理品"
+        ],
+        "microplastic_themes": [],
+        "url": "https://doi.org/10.1016/j.jhazmat.2026.144459"
+      },
+      {
         "doi": "10.1016/j.jhazmat.2026.144483",
         "title_zh": "",
         "journal": "JHM",
@@ -386,17 +394,6 @@
         ],
         "microplastic_themes": [],
         "url": "https://doi.org/10.1016/j.jhazmat.2026.144483"
-      },
-      {
-        "doi": "10.1016/j.jhazmat.2026.144459",
-        "title_zh": "",
-        "journal": "JHM",
-        "published": "2027-01-01",
-        "pollutant_categories": [
-          "药物与个人护理品"
-        ],
-        "microplastic_themes": [],
-        "url": "https://doi.org/10.1016/j.jhazmat.2026.144459"
       },
       {
         "doi": "10.1016/j.jhazmat.2026.144489",
@@ -465,32 +462,20 @@
           "环境行为与迁移"
         ],
         "url": "https://doi.org/10.1016/j.jhazmat.2026.144531"
-      },
-      {
-        "doi": "10.1016/j.jhazmat.2026.144321",
-        "title_zh": "",
-        "journal": "JHM",
-        "published": "2027-01-01",
-        "pollutant_categories": [
-          "微塑料",
-          "纳米材料"
-        ],
-        "microplastic_themes": [],
-        "url": "https://doi.org/10.1016/j.jhazmat.2026.144321"
       }
     ],
     "writing_brief": {
-      "date": "2026-12-18",
-      "overview": "本周共整理 10 篇新污染物相关文献，其中微塑料 3 篇。研究热点集中在「环境行为与迁移」，建议优先从微塑料日常暴露、环境归趋或健康风险角度组织写作。",
+      "date": "2026-12-19",
+      "overview": "本周共整理 9 篇新污染物相关文献（微塑料 2 篇）。当前最热方向为「重金属与放射性」，可结合本土案例或政策语境展开评论。",
       "stats": {
-        "total_pollutant": 10,
-        "microplastic": 3,
+        "total_pollutant": 9,
+        "microplastic": 2,
         "categories": {
           "重金属与放射性": 4,
-          "纳米材料": 2,
           "药物与个人护理品": 1,
+          "纳米材料": 1,
           "PFAS": 2,
-          "微塑料": 3
+          "微塑料": 2
         },
         "microplastic_themes": {
           "环境行为与迁移": 1
@@ -527,20 +512,6 @@
           ]
         },
         {
-          "theme": "纳米材料",
-          "category": "纳米材料",
-          "article_count": 2,
-          "heat_level": "中",
-          "sample_titles": [
-            "Hierarchically porous amidoxime-functionalized MOF-808 aerogel microreactors for",
-            "Combined effects of PVC micro-nanoplastics (MNPs) and environmental pollutants ("
-          ],
-          "writing_angles": [
-            "新污染物周报：纳米材料 为何成为近期研究焦点？",
-            "跨期刊观察：JHM 最新论文传递了怎样的研究风向？"
-          ]
-        },
-        {
           "theme": "PFAS",
           "category": "PFAS",
           "article_count": 2,
@@ -566,10 +537,23 @@
             "水环境中的隐形杀手：药物与个人护理品 研究热点解读",
             "消毒副产物 + 新污染物：管网末端正在发生什么化学反应？"
           ]
+        },
+        {
+          "theme": "纳米材料",
+          "category": "纳米材料",
+          "article_count": 1,
+          "heat_level": "低",
+          "sample_titles": [
+            "Hierarchically porous amidoxime-functionalized MOF-808 aerogel microreactors for"
+          ],
+          "writing_angles": [
+            "新污染物周报：纳米材料 为何成为近期研究焦点？",
+            "跨期刊观察：JHM 最新论文传递了怎样的研究风向？"
+          ]
         }
       ],
       "microplastic_summary": {
-        "count": 3,
+        "count": 2,
         "top_themes": [
           {
             "theme": "环境行为与迁移",
@@ -578,11 +562,10 @@
         ],
         "key_findings": [
           "【综合】Land-use contrasts and cross-layer associations of microplas",
-          "【环境行为与迁移】Impacts of combined microplastic and tetracycline pollution ",
-          "【综合】Combined effects of PVC micro-nanoplastics (MNPs) and enviro"
+          "【环境行为与迁移】Impacts of combined microplastic and tetracycline pollution "
         ],
         "recommended_angles": [
-          "从环境行为与迁移切入：最新研究揭示了哪些容易被忽视的风险？（本周已有 3 篇相关论文，话题热度较高）",
+          "从环境行为与迁移切入：最新研究揭示了哪些容易被忽视的风险？",
           "对比JHM最新成果：环境行为与迁移研究正在发生哪些范式转变？",
           "写给非专业读者：微塑料到底意味着什么，我们该如何理解？"
         ]
@@ -601,19 +584,6 @@
           "why_write": "命中微塑料热点（微塑料/环境行为与迁移），具备科普/评论写作价值",
           "suggested_angle": "从环境行为与迁移切入：最新研究揭示了哪些容易被忽视的风险？",
           "url": "https://doi.org/10.1016/j.jhazmat.2026.144531"
-        },
-        {
-          "title_zh": "Combined effects of PVC micro-nanoplastics (MNPs) and environmental pollutants (EPs) on lettuce and wheat: Mechanistic insights and food safety implications",
-          "journal": "JHM",
-          "published": "2027-01-01",
-          "categories": [
-            "微塑料",
-            "纳米材料"
-          ],
-          "microplastic_themes": [],
-          "why_write": "命中微塑料热点（微塑料/），具备科普/评论写作价值",
-          "suggested_angle": "从微塑料切入：最新研究揭示了哪些容易被忽视的风险？",
-          "url": "https://doi.org/10.1016/j.jhazmat.2026.144321"
         },
         {
           "title_zh": "Land-use contrasts and cross-layer associations of microplastics in arid soils",
@@ -651,6 +621,18 @@
           "why_write": "命中新污染物热点（重金属与放射性），具备科普/评论写作价值",
           "suggested_angle": "新污染物周报：重金属与放射性 为何成为近期研究焦点？",
           "url": "https://doi.org/10.1016/j.jhazmat.2026.144372"
+        },
+        {
+          "title_zh": "Attenuating the mobility and pathogenic risks of manure-derived antibiotic resistance genes across the soil-plant continuum: Thermophilic composting as a critical upstream intervention",
+          "journal": "JHM",
+          "published": "2027-01-01",
+          "categories": [
+            "药物与个人护理品"
+          ],
+          "microplastic_themes": [],
+          "why_write": "命中新污染物热点（药物与个人护理品），具备科普/评论写作价值",
+          "suggested_angle": "水环境中的隐形杀手：药物与个人护理品 研究热点解读",
+          "url": "https://doi.org/10.1016/j.jhazmat.2026.144459"
         }
       ]
     }
