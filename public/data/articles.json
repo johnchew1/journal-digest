@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T07:04:04Z",
+  "updated_at": "2026-12-21T17:34:58Z",
   "journals": {
     "NC": {
       "name": "Nature Communications",
@@ -14,28 +14,1005 @@
       "color": "#27ae60"
     }
   },
-  "articles": [],
+  "articles": [
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "Rapid screening of antimicrobial probiotics using BIP@MTT electrochemical sensor: Vibrio bacteria as case of study",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144351",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144351",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "Phosphate-mediated U(VI) immobilization by Pseudomonas aeruginosa Y1 in uranium-contaminated soil",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144372",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144372",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [
+        "重金属与放射性"
+      ],
+      "is_microplastic": false,
+      "is_emerging_pollutant": true,
+      "microplastic_themes": [],
+      "relevance_score": 1
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "Binary nanofiber membranes based on enhanced oil-water dual-channels by inverse piezoelectric effect for efficient wastewater treatment",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144397",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144397",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "Unraveling transient Mn(V) chemistry in permanganate-based oxidation systems through selective discrimination from Mn(VI)",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144309",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144309",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "Spatially heterogeneous groundwater nitrate responses and potential mobilization of vadose-zone legacy nitrate under ecological water replenishment",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144523",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144523",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "Attenuating the mobility and pathogenic risks of manure-derived antibiotic resistance genes across the soil-plant continuum: Thermophilic composting as a critical upstream intervention",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144459",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144459",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [
+        "药物与个人护理品"
+      ],
+      "is_microplastic": false,
+      "is_emerging_pollutant": true,
+      "microplastic_themes": [],
+      "relevance_score": 1
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "When the dust settles: Repeated low-concentration indoor dust exposure induces temporal cellular and secretome responses in alveolar epithelial cells",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144485",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144485",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "Hierarchically porous amidoxime-functionalized MOF-808 aerogel microreactors for selective uranium extraction from seawater via synergistic coordination",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144483",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144483",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [
+        "重金属与放射性",
+        "纳米材料"
+      ],
+      "is_microplastic": false,
+      "is_emerging_pollutant": true,
+      "microplastic_themes": [],
+      "relevance_score": 2
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "Environmental matrix effects on fluorine mineralization and products of incomplete destruction during the pyrolysis of perfluorooctanoic acid (PFOA)",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144489",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144489",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [
+        "PFAS"
+      ],
+      "is_microplastic": false,
+      "is_emerging_pollutant": true,
+      "microplastic_themes": [],
+      "relevance_score": 1
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "Unmasking the iceberg: Time-dependent toxicity screening of environmental mixtures",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144349",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144349",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "Flash Joule heating-coupled hydrothermal upcycling of Al/Si-rich leaching residue from polishing powder waste into NaA zeolite for efficient heavy metal removal",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144429",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144429",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "Bacillus paranthracis YB‑11 loaded biochar enhances cadmium detoxification effect in tobacco",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144254",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144254",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [
+        "重金属与放射性"
+      ],
+      "is_microplastic": false,
+      "is_emerging_pollutant": true,
+      "microplastic_themes": [],
+      "relevance_score": 1
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "Cu(II) promotes Pseudomonas putida MnB1-mediated Tl(I) immobilization through stringent-response-associated metabolic reallocation and enhanced enzymatic Mn(II) oxidation",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144532",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144532",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "Land-use contrasts and cross-layer associations of microplastics in arid soils",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144516",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144516",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [
+        "微塑料"
+      ],
+      "is_microplastic": true,
+      "is_emerging_pollutant": true,
+      "microplastic_themes": [],
+      "relevance_score": 1
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "Reply to “A discussion on N-terminal signal peptide removed ADH3 and the hydrolytic activity on ochratoxin A in the published paper by Dai et al. (2023)” by Zhang et al. (2024)",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144466",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144466",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "The spatial distribution pattern and influencing factors of antimony (Sb) and arsenic (As) in surface soils of eastern and central China",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144368",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144368",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [
+        "重金属与放射性"
+      ],
+      "is_microplastic": false,
+      "is_emerging_pollutant": true,
+      "microplastic_themes": [],
+      "relevance_score": 1
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "Ultrashort-chain per- and polyfluoroalkyl substance (PFAS) trifluoroacetic acid triggers phytotoxicity via disrupting nitrogen and phosphorus homeostasis and reprogramming phenylpropanoid metabolism",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144430",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144430",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [
+        "PFAS"
+      ],
+      "is_microplastic": false,
+      "is_emerging_pollutant": true,
+      "microplastic_themes": [],
+      "relevance_score": 1
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "Impacts of combined microplastic and tetracycline pollution on Chinese cabbage growth and soil ecosystems",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144531",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144531",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [
+        "微塑料"
+      ],
+      "is_microplastic": true,
+      "is_emerging_pollutant": true,
+      "microplastic_themes": [
+        "环境行为与迁移"
+      ],
+      "relevance_score": 2
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "Eco-friendly MOF-functionalized electrospun composite membranes via one-step crosslinking for efficient separation and sensitive determination of EDCs in complex matrices",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144377",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144377",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [
+        "纳米材料"
+      ],
+      "is_microplastic": false,
+      "is_emerging_pollutant": true,
+      "microplastic_themes": [],
+      "relevance_score": 1
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "Combined effects of PVC micro-nanoplastics (MNPs) and environmental pollutants (EPs) on lettuce and wheat: Mechanistic insights and food safety implications",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144321",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144321",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [
+        "微塑料",
+        "纳米材料"
+      ],
+      "is_microplastic": true,
+      "is_emerging_pollutant": true,
+      "microplastic_themes": [],
+      "relevance_score": 2
+    },
+    {
+      "journal": "NC",
+      "journal_name": "Nature Communications",
+      "title": "Predicting unprecedented hot temperature extreme occurrences up to a year in advance",
+      "abstract": "Abstract Unprecedented hot temperature extremes (UTEx) severely stress human and natural systems by exceeding historical climate ranges and regionally even breaching potential adaptability limits, making reliable predictions crucial. Using initialised decadal hindcasts and historical forcing simulations from the Coupled Model Intercomparison Project Phase 6, we explore to what extent UTEx can be predicted on interannual time scales. We find that the occurrence of UTEx in the following year can be skilfully predicted in some predominantly tropical regions using initialised climate predictions, while historical climate simulations show little skill. This suggests that to predict the annual occurrences of UTEx, correctly capturing the phase of climate variability is key. UTEx in these regions occur predominantly during El Niño years, grounding the prediction of such extremes in tropical Pacific predictability. Our findings establish the feasibility of predicting annual occurrences of unprecedented climate extremes, providing a foundation for future early warning systems.",
+      "published": "2026-12-21",
+      "doi": "10.1038/s41467-026-80888-9",
+      "url": "https://doi.org/10.1038/s41467-026-80888-9",
+      "title_zh": "",
+      "abstract_zh": "",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "NC",
+      "journal_name": "Nature Communications",
+      "title": "Heptad repeat refolding orchestrates stepwise S1 shedding during SARS-CoV-2 spike activation",
+      "abstract": "",
+      "published": "2026-12-21",
+      "doi": "10.1038/s41467-026-80195-3",
+      "url": "https://doi.org/10.1038/s41467-026-80195-3",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "NC",
+      "journal_name": "Nature Communications",
+      "title": "Developing a sensory representation of an artificial body part",
+      "abstract": "Abstract Somatosensory feedback is crucial for motor control, yet artificial limbs are thought to lack such feedback. We investigated whether indirect feedback from a wearable motor augmentation device (a robotic extra digit) can inform the somatosensory system to support a distinct artificial limb representation. We first assessed whether participants can perceive somatosensory information through the device. Participants could discriminate haptic properties across spatial and temporal dimensions, demonstrating versatile, intuitive interpretation of indirect somatosensory signals. Using fMRI, we next studied the emergence of the extra digit’s neural representation. Representational similarity analysis revealed a distinct, topographically-organised representation of the robotic digit. Following seven days of training to use the device, this representation refined to become more similar to the biological fingers, converging with experiential somatosensory integration of the extra digit. By probing the boundaries of brain plasticity through adaptation to an artificial limb, we have demonstrated the malleability of our sensory body representation. Understanding this seamless integration across the brain and body is crucial for our future relationship with technology.",
+      "published": "2026-12-21",
+      "doi": "10.1038/s41467-026-79436-2",
+      "url": "https://doi.org/10.1038/s41467-026-79436-2",
+      "title_zh": "",
+      "abstract_zh": "",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "NC",
+      "journal_name": "Nature Communications",
+      "title": "Climate and taxonomic drivers of global forest growth resilience synchrony",
+      "abstract": "Abstract Forest growth components, especially growth resilience and its synchrony, are important predictors of future forest productivity and carbon storage potential under climate warming, as they reflect how trees cope with and recover from climate stressors. However, the global spatiotemporal dynamics and main drivers of resilience synchrony remain unclear. To address this question, we analyze 2,233 global tree-ring records and evaluate potential drivers, including functional and hydraulic traits, stand features (age and density), growth variability, climate synchrony, and taxonomic and geographic factors. Resilience synchrony is 28.6% higher in arid than humid regions (0.464 ± 0.007 vs. 0.361 ± 0.004) and 55.1% higher among angiosperms than gymnosperms (weighted means of 0.028 and 0.018, respectively, p < 0.05). Since the 1950s, resilience synchrony increased in arid regions, particularly across North America and Asia (0.002 yr −1 ). Growth and climate variability contribute greatly to resilience synchrony. Higher resilience synchrony in xeric angiosperm forests may reflect synchronized responses to climate extremes, such as hotter droughts driven by elevated evaporative demand, whereas changes in gymnosperm resilience synchrony depend more on precipitation. Under future warming and aridification, increasing resilience synchrony may enhance spatially coherent growth responses to climate stress, with potential implications for forest productivity and carbon uptake.",
+      "published": "2026-12-21",
+      "doi": "10.1038/s41467-026-80420-z",
+      "url": "https://doi.org/10.1038/s41467-026-80420-z",
+      "title_zh": "",
+      "abstract_zh": "",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "NC",
+      "journal_name": "Nature Communications",
+      "title": "Human adaptation to climate change drives increased pathogen spillover risk",
+      "abstract": "",
+      "published": "2026-12-21",
+      "doi": "10.1038/s41467-026-80482-z",
+      "url": "https://doi.org/10.1038/s41467-026-80482-z",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "NC",
+      "journal_name": "Nature Communications",
+      "title": "A pesticide assessment-monitoring-feedback approach for safeguarding pollinators",
+      "abstract": "Abstract Regulatory frameworks for pesticides inadequately capture real-world exposure and impacts on pollinators and other non-target species, contributing to widespread ecological harm. Despite advances in characterising pesticide ‘risk’ across landsc\\apes, these indices remain unvalidated and disconnected from environmental risk assessment. Here, we identify and empirically support pesticide risk thresholds for bees by linking pesticide risk to colony-level outcomes in the bee species Bombus terrestris . These thresholds provide a basis for a simplified, yet realistic and protective, pesticide approval process, supported by post-approval monitoring that can inform and refine environmental risk assessment. This approach, sought by international policymakers, scientists, and regulators, builds on existing regulatory tools, standard toxicity tests, model species, and monitoring programs to offer a pragmatic and straightforward pathway for integrating real-world pesticide risk into environmental risk assessment.",
+      "published": "2026-12-21",
+      "doi": "10.1038/s41467-026-79647-7",
+      "url": "https://doi.org/10.1038/s41467-026-79647-7",
+      "title_zh": "",
+      "abstract_zh": "",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "NC",
+      "journal_name": "Nature Communications",
+      "title": "The REFLEX system enables in vivo identification of perivascular angiogenic monocytes/macrophages in the heart",
+      "abstract": "Abstract Direct identification of physically interacting cells in vivo remains challenging because conventional interactome analyses infer signaling partners from transcriptomes without revealing direct cellular contacts. In pressure-overload-induced cardiac remodeling, VEGF-A is essential for the maintenance of vascular integrity and cardiac function. However, the cellular sources and mechanisms of its delivery to endothelial cells remain unclear. Here, we developed a genetically encoded platform combining REFLEX mice with HUNTERuni-seq to identify and transcriptionally profile cells physically interacting with vascular endothelial cells. This approach identified Vegfa -positive monocytes/macrophages, which we named perivascular angiogenic monocytes/macrophages (PVAMs). Despite their small contribution to cardiac VEGF-A, loss of PVAM-derived VEGF-A impaired angiogenesis and systolic function during pressure overload. Direct contact between PVAMs and endothelial cells was critical for VEGF-A delivery to the latter. Conventional interactome analysis predicted that cardiomyocytes were the dominant sources of VEGF-A, but cardiomyocyte Vegfa deletion did not affect capillary density or systolic function in a model of heart failure. These results suggest that VEGF-A signaling relies not simply on free diffusion but on cellular proximity and physical contact between PVAMs and endothelial cells. REFLEX and HUNTERuni-seq provide a versatile platform for uncovering biologically critical cell-to-cell interactions and gaining insight into intercellular communication in pathological contexts.",
+      "published": "2026-12-21",
+      "doi": "10.1038/s41467-026-79975-8",
+      "url": "https://doi.org/10.1038/s41467-026-79975-8",
+      "title_zh": "",
+      "abstract_zh": "",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "NC",
+      "journal_name": "Nature Communications",
+      "title": "OnSight Pathology as a real time platform agnostic computational pathology companion for histopathology",
+      "abstract": "",
+      "published": "2026-12-21",
+      "doi": "10.1038/s41467-026-80658-7",
+      "url": "https://doi.org/10.1038/s41467-026-80658-7",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "NC",
+      "journal_name": "Nature Communications",
+      "title": "Coexpression between gene families improves prediction of stress response across angiosperms",
+      "abstract": "Abstract Recent advances in sequencing technology have dramatically expanded our access to genetic and expression data from diverse species. To leverage this expanding diversity of data, we identify conserved patterns of family-level coexpression that better predict regulatory responses to perturbations. We demonstrate that family-level coexpression networks are more stable across evolutionary distances than traditional gene-level networks. Investigating these family-level relationships by predicting stress responses across 7 different pairs of species, we show that family-level comparisons accurately capture and predict robust patterns of regulatory conservation, improving predictions of perturbation by up to 700% between highly diverged species compared to gene-level comparisons. This work provides a simple and robust approach for making coexpression comparisons among complex genomes, bridging the gap between model and non-model species, and paving the way for revealing new insights into the evolution of regulatory networks.",
+      "published": "2026-12-21",
+      "doi": "10.1038/s41467-026-81181-5",
+      "url": "https://doi.org/10.1038/s41467-026-81181-5",
+      "title_zh": "",
+      "abstract_zh": "",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "NC",
+      "journal_name": "Nature Communications",
+      "title": "Synchronization in coherently and dissipatively coupled spinor polariton time crystals",
+      "abstract": "Abstract The spinor degree of freedom associated with exciton-polariton condensates can spontaneously self-oscillate breaking time translation symmetry, thus showing a continuous time crystal (CTC) behavior. An open question in such driven-dissipative and non-linear quantum open systems is what happens when CTCs are brought together to interact. Here, we experimentally study polariton condensates in coupled traps, evidencing mutual induction and synchronization of the pseudospin temporal GHz dynamics in the CTC phase. The individual and relative orientation of the (limit cycle) precessing pseudospins can be tuned by the non-resonant optical excitation power, displaying both ferro and anti-ferro dynamical configurations. In the studied GaAs-based polariton structures optomechanical self-oscillation stabilizes the dynamics by introducing a long-lived internal clock. We theoretically show using semiclassical modeling that the exciton reservoir, together with the coherent and long-range dissipative inter-trap coupling, play important roles in the CTC dynamics. The investigation of time-broken symmetry is thus extended here to more complex non-Hermitian systems opening the path to study self-sustained collective dynamics in lattices of non-linear condensates.",
+      "published": "2026-12-21",
+      "doi": "10.1038/s41467-026-79765-2",
+      "url": "https://doi.org/10.1038/s41467-026-79765-2",
+      "title_zh": "",
+      "abstract_zh": "",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "NC",
+      "journal_name": "Nature Communications",
+      "title": "Oral silk protein-adjuvanted nanovaccines activate mucosal immunity to coordinate systemic antitumour responses in colon cancer",
+      "abstract": "Abstract Colon cancer (CC) arises at the intestinal mucosa, yet current vaccines predominantly elicit systemic rather than mucosal immunity. Oral vaccines can harness the extensive gut-associated lymphoid tissues to elicit mucosal immunity. However, oral adjuvants that simultaneously orchestrate mucosal and systemic immune responses remain lacking. Here we develop a naturally derived particulate adjuvant, the silk fibroin/sericin (SF/SS) complex, which activates both mucosal and systemic immunity. When incorporated into dendritic cell (DC)-targeting mulberry lipid nanoparticles that facilitate intestinal lymphatic transport after oral administration, SF/SS complexes activate DC innate immunity through TLR2 via MAPK and NF-κB pathways, promoting antigen-specific immune responses. Co-administration with tumour antigens promotes IgA⁺ plasma-cell homing to the colon and secretory IgA (sIgA) production. sIgA further binds gut microbiota, modulates bacterial compositions and metabolites, and enhances systemic antitumour surveillance, suppressing primary tumours and distant metastases. This oral vaccine provides a strategy for coordinated mucosal and systemic immunity against CC.",
+      "published": "2026-12-21",
+      "doi": "10.1038/s41467-026-80381-3",
+      "url": "https://doi.org/10.1038/s41467-026-80381-3",
+      "title_zh": "",
+      "abstract_zh": "",
+      "pollutant_categories": [
+        "纳米材料"
+      ],
+      "is_microplastic": false,
+      "is_emerging_pollutant": true,
+      "microplastic_themes": [],
+      "relevance_score": 1
+    },
+    {
+      "journal": "NC",
+      "journal_name": "Nature Communications",
+      "title": "Custom-synthesized corannulene supramolecular dimer as a multifunctional interlayer for scalable n-i-p perovskite solar modules",
+      "abstract": "",
+      "published": "2026-12-21",
+      "doi": "10.1038/s41467-026-80709-z",
+      "url": "https://doi.org/10.1038/s41467-026-80709-z",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "NC",
+      "journal_name": "Nature Communications",
+      "title": "A zoning scheme for multiple environmental needs in a changing climate",
+      "abstract": "",
+      "published": "2026-12-21",
+      "doi": "10.1038/s41467-026-81346-2",
+      "url": "https://doi.org/10.1038/s41467-026-81346-2",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "NC",
+      "journal_name": "Nature Communications",
+      "title": "Gelated macrophage-nanoparticle conjugate enables cytosolic miRNA delivery and microenvironment remodeling in myocardial ischemia-reperfusion injury",
+      "abstract": "",
+      "published": "2026-12-21",
+      "doi": "10.1038/s41467-026-81310-0",
+      "url": "https://doi.org/10.1038/s41467-026-81310-0",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [
+        "纳米材料"
+      ],
+      "is_microplastic": false,
+      "is_emerging_pollutant": true,
+      "microplastic_themes": [],
+      "relevance_score": 1
+    },
+    {
+      "journal": "NC",
+      "journal_name": "Nature Communications",
+      "title": "Decoupling interfacial vibration and acoustothermal mechanisms in heterogeneous ice nucleation on acousto-dynamic surfaces",
+      "abstract": "",
+      "published": "2026-12-21",
+      "doi": "10.1038/s41467-026-80642-1",
+      "url": "https://doi.org/10.1038/s41467-026-80642-1",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "NC",
+      "journal_name": "Nature Communications",
+      "title": "Environmental bacteria link green schoolyards to better child well-being and fewer allergy symptoms",
+      "abstract": "Abstract Understanding how biodiverse environments influence children’s health is critical for reducing allergies and related disorders. This cross-sectional study investigated how green schoolyards and associated bacteria relate to well-being and allergies in over 520 children across 37 Belgian schools. Using 16S rRNA gene amplicon sequencing of environmental and cheek skin microbiota, participatory environmental sampling, natural elements scoring, and questionnaires, we found context-dependent patterns in children from schools with green schoolyards: weak trends toward better well-being and clearer reductions in allergy symptoms, most evident in urban contexts. Rather than microbial diversity, these associations reflected specific schoolyard bacteria prevalent on children’s skin and negatively associated with allergy symptoms, including Bacillus , Microbacteriaceae, and Pseudomonas . These bacteria adhered to skin cells and showed immunomodulatory activity, including interleukin-10 induction. Their abundance correlated with schoolyard biodiversity and landscape type. Our work reveals how green schoolyards and associated bacteria may support children’s health and guide microbiome-informed greening interventions.",
+      "published": "2026-12-21",
+      "doi": "10.1038/s41467-026-80318-w",
+      "url": "https://doi.org/10.1038/s41467-026-80318-w",
+      "title_zh": "",
+      "abstract_zh": "",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "NC",
+      "journal_name": "Nature Communications",
+      "title": "An ultrasound-driven biphasic stimulator based on acoustic gratings for biomedical applications",
+      "abstract": "",
+      "published": "2026-12-21",
+      "doi": "10.1038/s41467-026-81256-3",
+      "url": "https://doi.org/10.1038/s41467-026-81256-3",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "NC",
+      "journal_name": "Nature Communications",
+      "title": "A network target for verbal episodic memory dysfunction derived from brain lesions and stimulation sites",
+      "abstract": "",
+      "published": "2026-12-21",
+      "doi": "10.1038/s41467-026-80528-2",
+      "url": "https://doi.org/10.1038/s41467-026-80528-2",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "NC",
+      "journal_name": "Nature Communications",
+      "title": "Thermoregulatory roles of preoptic area histamine H1 receptor-expressing neurons",
+      "abstract": "Abstract The preoptic area (POA) is a key regulator of body temperature, orchestrating behavioral and physiological thermoregulatory functions, including fever, torpor, and homeostatic responses to ambient temperature. Histamine regulates body temperature across animal taxa, including mammals, lower vertebrates, and invertebrates. Hrh1 , which encodes the histamine H 1 receptor, is expressed in several neuronal populations in the POA with limited overlap with other POA thermoregulatory neurons. Here we show that acute activation of POA Hrh1 neurons increases body temperature and physical activity. Acute inhibition attenuates the dark phase increase in body temperature without affecting physical activity. There is no effect of inhibition on body temperature during the light phase, fever, cold exposure, or warm exposure. Assessing behavioral thermoregulation, we find that POA Hrh1 neurons stimulate nest building in both sexes, possibly contributing to cold-induced nesting behavior. Through projections to the arcuate, dorsomedial hypothalamic and tuberomammillary nuclei, POA Hrh1 neurons can increase body temperature and physical activity. Overall, POA Hrh1 neurons participate in several thermoregulatory functions, including daily body temperature rhythm regulation, physical activity, and nest building behavior.",
+      "published": "2026-12-21",
+      "doi": "10.1038/s41467-026-80880-3",
+      "url": "https://doi.org/10.1038/s41467-026-80880-3",
+      "title_zh": "",
+      "abstract_zh": "",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "NC",
+      "journal_name": "Nature Communications",
+      "title": "Structural basis of RNA polymerase III backtracking, intrinsic RNA cleavage and reactivation",
+      "abstract": "",
+      "published": "2026-12-21",
+      "doi": "10.1038/s41467-026-80479-8",
+      "url": "https://doi.org/10.1038/s41467-026-80479-8",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    }
+  ],
   "digest": {
-    "pollutant_count": 0,
-    "microplastic_count": 0,
-    "pollutant_articles": [],
+    "pollutant_count": 13,
+    "microplastic_count": 3,
+    "pollutant_articles": [
+      {
+        "doi": "10.1016/j.jhazmat.2026.144372",
+        "title_zh": "",
+        "journal": "JHM",
+        "published": "2027-01-01",
+        "pollutant_categories": [
+          "重金属与放射性"
+        ],
+        "microplastic_themes": [],
+        "url": "https://doi.org/10.1016/j.jhazmat.2026.144372"
+      },
+      {
+        "doi": "10.1016/j.jhazmat.2026.144459",
+        "title_zh": "",
+        "journal": "JHM",
+        "published": "2027-01-01",
+        "pollutant_categories": [
+          "药物与个人护理品"
+        ],
+        "microplastic_themes": [],
+        "url": "https://doi.org/10.1016/j.jhazmat.2026.144459"
+      },
+      {
+        "doi": "10.1016/j.jhazmat.2026.144483",
+        "title_zh": "",
+        "journal": "JHM",
+        "published": "2027-01-01",
+        "pollutant_categories": [
+          "重金属与放射性",
+          "纳米材料"
+        ],
+        "microplastic_themes": [],
+        "url": "https://doi.org/10.1016/j.jhazmat.2026.144483"
+      },
+      {
+        "doi": "10.1016/j.jhazmat.2026.144489",
+        "title_zh": "",
+        "journal": "JHM",
+        "published": "2027-01-01",
+        "pollutant_categories": [
+          "PFAS"
+        ],
+        "microplastic_themes": [],
+        "url": "https://doi.org/10.1016/j.jhazmat.2026.144489"
+      },
+      {
+        "doi": "10.1016/j.jhazmat.2026.144254",
+        "title_zh": "",
+        "journal": "JHM",
+        "published": "2027-01-01",
+        "pollutant_categories": [
+          "重金属与放射性"
+        ],
+        "microplastic_themes": [],
+        "url": "https://doi.org/10.1016/j.jhazmat.2026.144254"
+      },
+      {
+        "doi": "10.1016/j.jhazmat.2026.144516",
+        "title_zh": "",
+        "journal": "JHM",
+        "published": "2027-01-01",
+        "pollutant_categories": [
+          "微塑料"
+        ],
+        "microplastic_themes": [],
+        "url": "https://doi.org/10.1016/j.jhazmat.2026.144516"
+      },
+      {
+        "doi": "10.1016/j.jhazmat.2026.144368",
+        "title_zh": "",
+        "journal": "JHM",
+        "published": "2027-01-01",
+        "pollutant_categories": [
+          "重金属与放射性"
+        ],
+        "microplastic_themes": [],
+        "url": "https://doi.org/10.1016/j.jhazmat.2026.144368"
+      },
+      {
+        "doi": "10.1016/j.jhazmat.2026.144430",
+        "title_zh": "",
+        "journal": "JHM",
+        "published": "2027-01-01",
+        "pollutant_categories": [
+          "PFAS"
+        ],
+        "microplastic_themes": [],
+        "url": "https://doi.org/10.1016/j.jhazmat.2026.144430"
+      },
+      {
+        "doi": "10.1016/j.jhazmat.2026.144531",
+        "title_zh": "",
+        "journal": "JHM",
+        "published": "2027-01-01",
+        "pollutant_categories": [
+          "微塑料"
+        ],
+        "microplastic_themes": [
+          "环境行为与迁移"
+        ],
+        "url": "https://doi.org/10.1016/j.jhazmat.2026.144531"
+      },
+      {
+        "doi": "10.1016/j.jhazmat.2026.144377",
+        "title_zh": "",
+        "journal": "JHM",
+        "published": "2027-01-01",
+        "pollutant_categories": [
+          "纳米材料"
+        ],
+        "microplastic_themes": [],
+        "url": "https://doi.org/10.1016/j.jhazmat.2026.144377"
+      },
+      {
+        "doi": "10.1016/j.jhazmat.2026.144321",
+        "title_zh": "",
+        "journal": "JHM",
+        "published": "2027-01-01",
+        "pollutant_categories": [
+          "微塑料",
+          "纳米材料"
+        ],
+        "microplastic_themes": [],
+        "url": "https://doi.org/10.1016/j.jhazmat.2026.144321"
+      },
+      {
+        "doi": "10.1038/s41467-026-80381-3",
+        "title_zh": "",
+        "journal": "NC",
+        "published": "2026-12-21",
+        "pollutant_categories": [
+          "纳米材料"
+        ],
+        "microplastic_themes": [],
+        "url": "https://doi.org/10.1038/s41467-026-80381-3"
+      },
+      {
+        "doi": "10.1038/s41467-026-81310-0",
+        "title_zh": "",
+        "journal": "NC",
+        "published": "2026-12-21",
+        "pollutant_categories": [
+          "纳米材料"
+        ],
+        "microplastic_themes": [],
+        "url": "https://doi.org/10.1038/s41467-026-81310-0"
+      }
+    ],
     "writing_brief": {
       "date": "2026-12-21",
-      "overview": "本周暂无明确命中新污染物/微塑料关键词的论文，建议扩大检索范围或关注综述类文章。",
+      "overview": "本周共整理 13 篇新污染物相关文献，其中微塑料 3 篇。研究热点集中在「环境行为与迁移」，建议优先从微塑料日常暴露、环境归趋或健康风险角度组织写作。",
       "stats": {
-        "total_pollutant": 0,
-        "microplastic": 0,
-        "categories": {},
-        "microplastic_themes": {}
+        "total_pollutant": 13,
+        "microplastic": 3,
+        "categories": {
+          "重金属与放射性": 4,
+          "药物与个人护理品": 1,
+          "纳米材料": 5,
+          "PFAS": 2,
+          "微塑料": 3
+        },
+        "microplastic_themes": {
+          "环境行为与迁移": 1
+        }
       },
-      "hot_themes": [],
+      "hot_themes": [
+        {
+          "theme": "纳米材料",
+          "category": "纳米材料",
+          "article_count": 5,
+          "heat_level": "高",
+          "sample_titles": [
+            "Hierarchically porous amidoxime-functionalized MOF-808 aerogel microreactors for",
+            "Eco-friendly MOF-functionalized electrospun composite membranes via one-step cro",
+            "Combined effects of PVC micro-nanoplastics (MNPs) and environmental pollutants ("
+          ],
+          "writing_angles": [
+            "新污染物周报：纳米材料 为何成为近期研究焦点？（本周已有 5 篇相关论文，话题热度较高）",
+            "跨期刊观察：JHM 最新论文传递了怎样的研究风向？"
+          ]
+        },
+        {
+          "theme": "重金属与放射性",
+          "category": "重金属与放射性",
+          "article_count": 4,
+          "heat_level": "高",
+          "sample_titles": [
+            "Phosphate-mediated U(VI) immobilization by Pseudomonas aeruginosa Y1 in uranium-",
+            "Hierarchically porous amidoxime-functionalized MOF-808 aerogel microreactors for",
+            "Bacillus paranthracis YB‑11 loaded biochar enhances cadmium detoxification effec"
+          ],
+          "writing_angles": [
+            "新污染物周报：重金属与放射性 为何成为近期研究焦点？（本周已有 4 篇相关论文，话题热度较高）",
+            "跨期刊观察：JHM 最新论文传递了怎样的研究风向？"
+          ]
+        },
+        {
+          "theme": "微塑料 · 环境行为与迁移",
+          "category": "微塑料",
+          "article_count": 1,
+          "heat_level": "高",
+          "sample_titles": [
+            "Impacts of combined microplastic and tetracycline pollution on Chinese cabbage g"
+          ],
+          "writing_angles": [
+            "从环境行为与迁移切入：最新研究揭示了哪些容易被忽视的风险？",
+            "对比JHM最新成果：环境行为与迁移研究正在发生哪些范式转变？",
+            "写给非专业读者：ecosystem到底意味着什么，我们该如何理解？"
+          ]
+        },
+        {
+          "theme": "PFAS",
+          "category": "PFAS",
+          "article_count": 2,
+          "heat_level": "中",
+          "sample_titles": [
+            "Environmental matrix effects on fluorine mineralization and products of incomple",
+            "Ultrashort-chain per- and polyfluoroalkyl substance (PFAS) trifluoroacetic acid "
+          ],
+          "writing_angles": [
+            "PFAS 研究新进展：PFAS——公众最需要知道什么？",
+            "从实验室到现实：最新 PFAS 毒性/归趋研究如何影响治理逻辑？"
+          ]
+        },
+        {
+          "theme": "药物与个人护理品",
+          "category": "药物与个人护理品",
+          "article_count": 1,
+          "heat_level": "低",
+          "sample_titles": [
+            "Attenuating the mobility and pathogenic risks of manure-derived antibiotic resis"
+          ],
+          "writing_angles": [
+            "水环境中的隐形杀手：药物与个人护理品 研究热点解读",
+            "消毒副产物 + 新污染物：管网末端正在发生什么化学反应？"
+          ]
+        }
+      ],
       "microplastic_summary": {
-        "count": 0,
-        "top_themes": [],
-        "key_findings": [],
-        "recommended_angles": []
+        "count": 3,
+        "top_themes": [
+          {
+            "theme": "环境行为与迁移",
+            "count": 1
+          }
+        ],
+        "key_findings": [
+          "【综合】Land-use contrasts and cross-layer associations of microplas",
+          "【环境行为与迁移】Impacts of combined microplastic and tetracycline pollution ",
+          "【综合】Combined effects of PVC micro-nanoplastics (MNPs) and enviro"
+        ],
+        "recommended_angles": [
+          "从环境行为与迁移切入：最新研究揭示了哪些容易被忽视的风险？（本周已有 3 篇相关论文，话题热度较高）",
+          "对比JHM最新成果：环境行为与迁移研究正在发生哪些范式转变？",
+          "写给非专业读者：微塑料到底意味着什么，我们该如何理解？"
+        ]
       },
-      "daily_picks": []
+      "daily_picks": [
+        {
+          "title_zh": "Impacts of combined microplastic and tetracycline pollution on Chinese cabbage growth and soil ecosystems",
+          "journal": "JHM",
+          "published": "2027-01-01",
+          "categories": [
+            "微塑料"
+          ],
+          "microplastic_themes": [
+            "环境行为与迁移"
+          ],
+          "why_write": "命中微塑料热点（微塑料/环境行为与迁移），具备科普/评论写作价值",
+          "suggested_angle": "从环境行为与迁移切入：最新研究揭示了哪些容易被忽视的风险？",
+          "url": "https://doi.org/10.1016/j.jhazmat.2026.144531"
+        },
+        {
+          "title_zh": "Combined effects of PVC micro-nanoplastics (MNPs) and environmental pollutants (EPs) on lettuce and wheat: Mechanistic insights and food safety implications",
+          "journal": "JHM",
+          "published": "2027-01-01",
+          "categories": [
+            "微塑料",
+            "纳米材料"
+          ],
+          "microplastic_themes": [],
+          "why_write": "命中微塑料热点（微塑料/），具备科普/评论写作价值",
+          "suggested_angle": "从微塑料切入：最新研究揭示了哪些容易被忽视的风险？",
+          "url": "https://doi.org/10.1016/j.jhazmat.2026.144321"
+        },
+        {
+          "title_zh": "Land-use contrasts and cross-layer associations of microplastics in arid soils",
+          "journal": "JHM",
+          "published": "2027-01-01",
+          "categories": [
+            "微塑料"
+          ],
+          "microplastic_themes": [],
+          "why_write": "命中微塑料热点（微塑料/），具备科普/评论写作价值",
+          "suggested_angle": "从微塑料切入：最新研究揭示了哪些容易被忽视的风险？",
+          "url": "https://doi.org/10.1016/j.jhazmat.2026.144516"
+        },
+        {
+          "title_zh": "Hierarchically porous amidoxime-functionalized MOF-808 aerogel microreactors for selective uranium extraction from seawater via synergistic coordination",
+          "journal": "JHM",
+          "published": "2027-01-01",
+          "categories": [
+            "重金属与放射性",
+            "纳米材料"
+          ],
+          "microplastic_themes": [],
+          "why_write": "命中新污染物热点（重金属与放射性、纳米材料），具备科普/评论写作价值",
+          "suggested_angle": "新污染物周报：重金属与放射性 为何成为近期研究焦点？",
+          "url": "https://doi.org/10.1016/j.jhazmat.2026.144483"
+        },
+        {
+          "title_zh": "Phosphate-mediated U(VI) immobilization by Pseudomonas aeruginosa Y1 in uranium-contaminated soil",
+          "journal": "JHM",
+          "published": "2027-01-01",
+          "categories": [
+            "重金属与放射性"
+          ],
+          "microplastic_themes": [],
+          "why_write": "命中新污染物热点（重金属与放射性），具备科普/评论写作价值",
+          "suggested_angle": "新污染物周报：重金属与放射性 为何成为近期研究焦点？",
+          "url": "https://doi.org/10.1016/j.jhazmat.2026.144372"
+        }
+      ]
     }
   }
 }
