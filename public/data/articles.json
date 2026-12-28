@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T15:04:52Z",
+  "updated_at": "2026-12-28T07:57:13Z",
   "journals": {
     "NC": {
       "name": "Nature Communications",
@@ -15,22 +15,6 @@
     }
   },
   "articles": [
-    {
-      "journal": "JHM",
-      "journal_name": "Journal of Hazardous Materials",
-      "title": "Development of a noncompetitive immunoassay for ochratoxin A based on an anti-immunocomplex monoclonal antibody",
-      "abstract": "",
-      "published": "2027-01-01",
-      "doi": "10.1016/j.jhazmat.2026.144551",
-      "url": "https://doi.org/10.1016/j.jhazmat.2026.144551",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
     {
       "journal": "JHM",
       "journal_name": "Journal of Hazardous Materials",
@@ -50,24 +34,6 @@
     {
       "journal": "JHM",
       "journal_name": "Journal of Hazardous Materials",
-      "title": "Simultaneous removal of residual antibiotics and conversion of organic nitrogen in swine wastewater by 8Mn7Ce3Co5Ox/Al2O3 catalyzed ozonation: Performance and mechanisms",
-      "abstract": "",
-      "published": "2027-01-01",
-      "doi": "10.1016/j.jhazmat.2026.144591",
-      "url": "https://doi.org/10.1016/j.jhazmat.2026.144591",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [
-        "药物与个人护理品"
-      ],
-      "is_microplastic": false,
-      "is_emerging_pollutant": true,
-      "microplastic_themes": [],
-      "relevance_score": 1
-    },
-    {
-      "journal": "JHM",
-      "journal_name": "Journal of Hazardous Materials",
       "title": "The hidden virome of soil amoebae: Diversity, resistance-associated genes and environmental implications",
       "abstract": "",
       "published": "2027-01-01",
@@ -80,6 +46,24 @@
       "is_emerging_pollutant": false,
       "microplastic_themes": [],
       "relevance_score": 0
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "Phosphate-mediated U(VI) immobilization by Pseudomonas aeruginosa Y1 in uranium-contaminated soil",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144372",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144372",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [
+        "重金属与放射性"
+      ],
+      "is_microplastic": false,
+      "is_emerging_pollutant": true,
+      "microplastic_themes": [],
+      "relevance_score": 1
     },
     {
       "journal": "JHM",
@@ -106,64 +90,11 @@
     {
       "journal": "JHM",
       "journal_name": "Journal of Hazardous Materials",
-      "title": "Phosphate-mediated U(VI) immobilization by Pseudomonas aeruginosa Y1 in uranium-contaminated soil",
+      "title": "Simultaneous removal of residual antibiotics and conversion of organic nitrogen in swine wastewater by 8Mn7Ce3Co5Ox/Al2O3 catalyzed ozonation: Performance and mechanisms",
       "abstract": "",
       "published": "2027-01-01",
-      "doi": "10.1016/j.jhazmat.2026.144372",
-      "url": "https://doi.org/10.1016/j.jhazmat.2026.144372",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [
-        "重金属与放射性"
-      ],
-      "is_microplastic": false,
-      "is_emerging_pollutant": true,
-      "microplastic_themes": [],
-      "relevance_score": 1
-    },
-    {
-      "journal": "JHM",
-      "journal_name": "Journal of Hazardous Materials",
-      "title": "Spatially heterogeneous groundwater nitrate responses and potential mobilization of vadose-zone legacy nitrate under ecological water replenishment",
-      "abstract": "",
-      "published": "2027-01-01",
-      "doi": "10.1016/j.jhazmat.2026.144523",
-      "url": "https://doi.org/10.1016/j.jhazmat.2026.144523",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "JHM",
-      "journal_name": "Journal of Hazardous Materials",
-      "title": "Hierarchically porous amidoxime-functionalized MOF-808 aerogel microreactors for selective uranium extraction from seawater via synergistic coordination",
-      "abstract": "",
-      "published": "2027-01-01",
-      "doi": "10.1016/j.jhazmat.2026.144483",
-      "url": "https://doi.org/10.1016/j.jhazmat.2026.144483",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [
-        "重金属与放射性",
-        "纳米材料"
-      ],
-      "is_microplastic": false,
-      "is_emerging_pollutant": true,
-      "microplastic_themes": [],
-      "relevance_score": 2
-    },
-    {
-      "journal": "JHM",
-      "journal_name": "Journal of Hazardous Materials",
-      "title": "Attenuating the mobility and pathogenic risks of manure-derived antibiotic resistance genes across the soil-plant continuum: Thermophilic composting as a critical upstream intervention",
-      "abstract": "",
-      "published": "2027-01-01",
-      "doi": "10.1016/j.jhazmat.2026.144459",
-      "url": "https://doi.org/10.1016/j.jhazmat.2026.144459",
+      "doi": "10.1016/j.jhazmat.2026.144591",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144591",
       "title_zh": "",
       "abstract_zh": "（暂无摘要）",
       "pollutant_categories": [
@@ -177,11 +108,11 @@
     {
       "journal": "JHM",
       "journal_name": "Journal of Hazardous Materials",
-      "title": "When the dust settles: Repeated low-concentration indoor dust exposure induces temporal cellular and secretome responses in alveolar epithelial cells",
+      "title": "Development of a noncompetitive immunoassay for ochratoxin A based on an anti-immunocomplex monoclonal antibody",
       "abstract": "",
       "published": "2027-01-01",
-      "doi": "10.1016/j.jhazmat.2026.144485",
-      "url": "https://doi.org/10.1016/j.jhazmat.2026.144485",
+      "doi": "10.1016/j.jhazmat.2026.144551",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144551",
       "title_zh": "",
       "abstract_zh": "（暂无摘要）",
       "pollutant_categories": [],
@@ -207,6 +138,43 @@
       "is_emerging_pollutant": true,
       "microplastic_themes": [],
       "relevance_score": 1
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "Attenuating the mobility and pathogenic risks of manure-derived antibiotic resistance genes across the soil-plant continuum: Thermophilic composting as a critical upstream intervention",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144459",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144459",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [
+        "药物与个人护理品"
+      ],
+      "is_microplastic": false,
+      "is_emerging_pollutant": true,
+      "microplastic_themes": [],
+      "relevance_score": 1
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "Hierarchically porous amidoxime-functionalized MOF-808 aerogel microreactors for selective uranium extraction from seawater via synergistic coordination",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144483",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144483",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [
+        "重金属与放射性",
+        "纳米材料"
+      ],
+      "is_microplastic": false,
+      "is_emerging_pollutant": true,
+      "microplastic_themes": [],
+      "relevance_score": 2
     },
     {
       "journal": "JHM",
@@ -243,6 +211,38 @@
     {
       "journal": "JHM",
       "journal_name": "Journal of Hazardous Materials",
+      "title": "When the dust settles: Repeated low-concentration indoor dust exposure induces temporal cellular and secretome responses in alveolar epithelial cells",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144485",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144485",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "Spatially heterogeneous groundwater nitrate responses and potential mobilization of vadose-zone legacy nitrate under ecological water replenishment",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144523",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144523",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
       "title": "Flash Joule heating-coupled hydrothermal upcycling of Al/Si-rich leaching residue from polishing powder waste into NaA zeolite for efficient heavy metal removal",
       "abstract": "",
       "published": "2027-01-01",
@@ -255,24 +255,6 @@
       "is_emerging_pollutant": false,
       "microplastic_themes": [],
       "relevance_score": 0
-    },
-    {
-      "journal": "JHM",
-      "journal_name": "Journal of Hazardous Materials",
-      "title": "Land-use contrasts and cross-layer associations of microplastics in arid soils",
-      "abstract": "",
-      "published": "2027-01-01",
-      "doi": "10.1016/j.jhazmat.2026.144516",
-      "url": "https://doi.org/10.1016/j.jhazmat.2026.144516",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [
-        "微塑料"
-      ],
-      "is_microplastic": true,
-      "is_emerging_pollutant": true,
-      "microplastic_themes": [],
-      "relevance_score": 1
     },
     {
       "journal": "JHM",
@@ -327,22 +309,6 @@
     {
       "journal": "JHM",
       "journal_name": "Journal of Hazardous Materials",
-      "title": "Highly crystalline fluorescent covalent organic framework and its imprinted composites for dual-mode detection and removal of 2,4,6-trinitrophenol",
-      "abstract": "",
-      "published": "2027-01-01",
-      "doi": "10.1016/j.jhazmat.2026.144612",
-      "url": "https://doi.org/10.1016/j.jhazmat.2026.144612",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "JHM",
-      "journal_name": "Journal of Hazardous Materials",
       "title": "Cu(II) promotes Pseudomonas putida MnB1-mediated Tl(I) immobilization through stringent-response-associated metabolic reallocation and enhanced enzymatic Mn(II) oxidation",
       "abstract": "",
       "published": "2027-01-01",
@@ -355,6 +321,56 @@
       "is_emerging_pollutant": false,
       "microplastic_themes": [],
       "relevance_score": 0
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "Adherence to national particulate matter protective behavior guidelines and environmental contaminant concentrations in young children: The Ko-CHENS cohort study",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144609",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144609",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "Ferrate(VI) oxidation of tetracycline in the presence of phenols and anilines: Volcano-shaped dependence on electron-donating capacity",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144486",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144486",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "EST",
+      "journal_name": "Environmental Science & Technology",
+      "title": "Cascade Dechlorination\nand Oxidative Mineralization\nof Halogenated Phenols by a Biotic-Abiotic Hybrid System",
+      "abstract": "Abstract Halogenated phenols pose a serious threat to the ecological environment and human health due to their high toxicity, persistence, and resistance to biodegradation. Although conventional noble-metal catalyzed reduction can efficiently convert these pollutants into less toxic intermediates, complete mineralization remains difficult to achieve. In this study, an integrated reduction–oxidation system, Bio-Pd0+Fe hybrid, was constructed, consisting of biogenic palladium nanoparticles, Shewanella oneidensis MR-1, and ferric iron. Through gas-regulation strategies, including switching gas composition in batch experiments and creating a microscale H2/O2 alternating environment in the continuous-flow reactor, this system enabled a cascade reaction integrating reductive dechlorination and oxidative mineralization. Under an H2 atmosphere, 2-chlorophenol was nearly completely hydrodechlorinated to phenol within 2 h. Upon switching to the oxidative stage, a Fenton-like reaction jointly driven by microbial activity and the catalytic material was triggered, achieving nearly complete mineralization of the pollutants. The system also exhibited excellent degradation performance toward other representative halogenated pollutants and maintained stable performance over five consecutive operational cycles. Notably, the hybrid system was successfully implemented in a membrane biofilm reactor (MBfR), where continuous-flow operation enabled integrated reductive dechlorination and oxidative mineralization. This study provides a sustainable platform for the advanced treatment of halogenated organic pollutants by coupling abiotic and biotic catalytic processes.",
+      "published": "2026-12-27",
+      "doi": "10.1021/acs.est.6c08260",
+      "url": "https://doi.org/10.1021/acs.est.6c08260",
+      "title_zh": "",
+      "abstract_zh": "",
+      "pollutant_categories": [
+        "纳米材料"
+      ],
+      "is_microplastic": false,
+      "is_emerging_pollutant": true,
+      "microplastic_themes": [],
+      "relevance_score": 1
     },
     {
       "journal": "EST",
@@ -885,13 +901,13 @@
     {
       "journal": "NC",
       "journal_name": "Nature Communications",
-      "title": "Aqueous-operable organic neuromorphic devices for biointerfaced sensing and computing",
-      "abstract": "",
+      "title": "Biphasic plasma p-tau217 and eMTBR-tau243 framework for tau PET topography and prognosis in alzheimer’s disease",
+      "abstract": "Abstract Biomarkers that rise early in Alzheimer’s disease may change little at advanced pathological burdens, limiting their later prognostic value. Plasma phosphorylated tau 217 (p-tau217) increases early, whereas endogenous microtubule-binding region tau243 (eMTBR-tau243), a marker associated with tau aggregation, may increase later. We evaluated a biphasic plasma framework integrating these biomarkers in relation to tau positron emission tomography (PET) topography and longitudinal cognitive decline. Across a primary cohort ( n = 1,769) and validation cohort ( n = 2,870), with subsets undergoing eMTBR-tau243 measurement and tau PET, baseline profiles defined two operational cross-sectional states: a phosphorylation state and an aggregation-associated state. eMTBR-tau243 increased more steeply at advanced tau burden and may provide complementary prognostic information beyond p-tau217 alone. The aggregation-associated state was associated with neocortical tau PET positivity and faster cognitive decline than the phosphorylation state. These findings support further evaluation of combined p-tau217 and eMTBR-tau243 profiles for prognostic stratification in tau-targeted trials.",
       "published": "2026-12-22",
-      "doi": "10.1038/s41467-026-80856-3",
-      "url": "https://doi.org/10.1038/s41467-026-80856-3",
+      "doi": "10.1038/s41467-026-81356-0",
+      "url": "https://doi.org/10.1038/s41467-026-81356-0",
       "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
+      "abstract_zh": "",
       "pollutant_categories": [],
       "is_microplastic": false,
       "is_emerging_pollutant": false,
@@ -901,13 +917,13 @@
     {
       "journal": "NC",
       "journal_name": "Nature Communications",
-      "title": "Biphasic plasma p-tau217 and eMTBR-tau243 framework for tau PET topography and prognosis in alzheimer’s disease",
-      "abstract": "Abstract Biomarkers that rise early in Alzheimer’s disease may change little at advanced pathological burdens, limiting their later prognostic value. Plasma phosphorylated tau 217 (p-tau217) increases early, whereas endogenous microtubule-binding region tau243 (eMTBR-tau243), a marker associated with tau aggregation, may increase later. We evaluated a biphasic plasma framework integrating these biomarkers in relation to tau positron emission tomography (PET) topography and longitudinal cognitive decline. Across a primary cohort ( n = 1,769) and validation cohort ( n = 2,870), with subsets undergoing eMTBR-tau243 measurement and tau PET, baseline profiles defined two operational cross-sectional states: a phosphorylation state and an aggregation-associated state. eMTBR-tau243 increased more steeply at advanced tau burden and may provide complementary prognostic information beyond p-tau217 alone. The aggregation-associated state was associated with neocortical tau PET positivity and faster cognitive decline than the phosphorylation state. These findings support further evaluation of combined p-tau217 and eMTBR-tau243 profiles for prognostic stratification in tau-targeted trials.",
+      "title": "Aqueous-operable organic neuromorphic devices for biointerfaced sensing and computing",
+      "abstract": "",
       "published": "2026-12-22",
-      "doi": "10.1038/s41467-026-81356-0",
-      "url": "https://doi.org/10.1038/s41467-026-81356-0",
+      "doi": "10.1038/s41467-026-80856-3",
+      "url": "https://doi.org/10.1038/s41467-026-80856-3",
       "title_zh": "",
-      "abstract_zh": "",
+      "abstract_zh": "（暂无摘要）",
       "pollutant_categories": [],
       "is_microplastic": false,
       "is_emerging_pollutant": false,
@@ -993,38 +1009,22 @@
       "is_emerging_pollutant": false,
       "microplastic_themes": [],
       "relevance_score": 0
-    },
-    {
-      "journal": "EST",
-      "journal_name": "Environmental Science & Technology",
-      "title": "Plant-Derived Nanovesicles\nas Bioaerosols: Aerosolization,\nEnvironmental Aging, and Ice-Nucleating Activity",
-      "abstract": "Abstract Biological aerosol particles influence atmospheric chemistry and cloud microphysics; however, the diversity and behavior of nanoscale biological particles in air remain constrained. Here, we evaluate plant-derived nanovesicles (NVs) as a previously unexplored class of nanoscale bioaerosol. NVs isolated from Norway spruce (Picea abies) and bilberry (Vaccinium myrtillus) were transferred from the aqueous to the aerosol phase and characterized during desiccation and environmental aging. Electrical mobility measurements showed that hydrated vesicles (50–250 nm) desiccated to Aitken-mode diameters (∼30 nm) without extensive fragmentation. Under thermal cycling, oxidative stress, and ultraviolet irradiation, NVs retained vesicular morphology while undergoing progressive surface-chemical modification, with characteristic charge-relaxation time scales of 1–27 h. Immersion-mode droplet-freezing experiments showed ice-nucleating activity between −15 and −8 °C, corresponding to site densities of ∼105–109 m–2, comparable or higher than those reported for other biogenic ice-nucleating particles. NV-like particles and plant-associated RNA signatures were detected in PM1 samples from a boreal forest site, providing preliminary evidence for NV-like material in air. Together, these results motivate future targeted field measurements, atmospheric-process studies, and model integration rather than providing quantitative conclusions about ambient NV abundance.",
-      "published": "2026-12-22",
-      "doi": "10.1021/acs.est.6c09863",
-      "url": "https://doi.org/10.1021/acs.est.6c09863",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
     }
   ],
   "digest": {
     "pollutant_count": 13,
-    "microplastic_count": 3,
+    "microplastic_count": 2,
     "pollutant_articles": [
       {
-        "doi": "10.1016/j.jhazmat.2026.144591",
+        "doi": "10.1016/j.jhazmat.2026.144372",
         "title_zh": "",
         "journal": "JHM",
         "published": "2027-01-01",
         "pollutant_categories": [
-          "药物与个人护理品"
+          "重金属与放射性"
         ],
         "microplastic_themes": [],
-        "url": "https://doi.org/10.1016/j.jhazmat.2026.144591"
+        "url": "https://doi.org/10.1016/j.jhazmat.2026.144372"
       },
       {
         "doi": "10.1016/j.jhazmat.2026.144570",
@@ -1042,15 +1042,37 @@
         "url": "https://doi.org/10.1016/j.jhazmat.2026.144570"
       },
       {
-        "doi": "10.1016/j.jhazmat.2026.144372",
+        "doi": "10.1016/j.jhazmat.2026.144591",
         "title_zh": "",
         "journal": "JHM",
         "published": "2027-01-01",
         "pollutant_categories": [
-          "重金属与放射性"
+          "药物与个人护理品"
         ],
         "microplastic_themes": [],
-        "url": "https://doi.org/10.1016/j.jhazmat.2026.144372"
+        "url": "https://doi.org/10.1016/j.jhazmat.2026.144591"
+      },
+      {
+        "doi": "10.1016/j.jhazmat.2026.144489",
+        "title_zh": "",
+        "journal": "JHM",
+        "published": "2027-01-01",
+        "pollutant_categories": [
+          "PFAS"
+        ],
+        "microplastic_themes": [],
+        "url": "https://doi.org/10.1016/j.jhazmat.2026.144489"
+      },
+      {
+        "doi": "10.1016/j.jhazmat.2026.144459",
+        "title_zh": "",
+        "journal": "JHM",
+        "published": "2027-01-01",
+        "pollutant_categories": [
+          "药物与个人护理品"
+        ],
+        "microplastic_themes": [],
+        "url": "https://doi.org/10.1016/j.jhazmat.2026.144459"
       },
       {
         "doi": "10.1016/j.jhazmat.2026.144483",
@@ -1065,39 +1087,6 @@
         "url": "https://doi.org/10.1016/j.jhazmat.2026.144483"
       },
       {
-        "doi": "10.1016/j.jhazmat.2026.144459",
-        "title_zh": "",
-        "journal": "JHM",
-        "published": "2027-01-01",
-        "pollutant_categories": [
-          "药物与个人护理品"
-        ],
-        "microplastic_themes": [],
-        "url": "https://doi.org/10.1016/j.jhazmat.2026.144459"
-      },
-      {
-        "doi": "10.1016/j.jhazmat.2026.144489",
-        "title_zh": "",
-        "journal": "JHM",
-        "published": "2027-01-01",
-        "pollutant_categories": [
-          "PFAS"
-        ],
-        "microplastic_themes": [],
-        "url": "https://doi.org/10.1016/j.jhazmat.2026.144489"
-      },
-      {
-        "doi": "10.1016/j.jhazmat.2026.144516",
-        "title_zh": "",
-        "journal": "JHM",
-        "published": "2027-01-01",
-        "pollutant_categories": [
-          "微塑料"
-        ],
-        "microplastic_themes": [],
-        "url": "https://doi.org/10.1016/j.jhazmat.2026.144516"
-      },
-      {
         "doi": "10.1016/j.jhazmat.2026.144254",
         "title_zh": "",
         "journal": "JHM",
@@ -1107,6 +1096,17 @@
         ],
         "microplastic_themes": [],
         "url": "https://doi.org/10.1016/j.jhazmat.2026.144254"
+      },
+      {
+        "doi": "10.1021/acs.est.6c08260",
+        "title_zh": "",
+        "journal": "EST",
+        "published": "2026-12-27",
+        "pollutant_categories": [
+          "纳米材料"
+        ],
+        "microplastic_themes": [],
+        "url": "https://doi.org/10.1021/acs.est.6c08260"
       },
       {
         "doi": "10.1021/acs.est.6c15315",
@@ -1169,17 +1169,17 @@
       }
     ],
     "writing_brief": {
-      "date": "2026-12-27",
-      "overview": "本周共整理 13 篇新污染物相关文献，其中微塑料 3 篇。研究热点集中在「生态效应」，建议优先从微塑料日常暴露、环境归趋或健康风险角度组织写作。",
+      "date": "2026-12-28",
+      "overview": "本周共整理 13 篇新污染物相关文献（微塑料 2 篇）。当前最热方向为「重金属与放射性」，可结合本土案例或政策语境展开评论。",
       "stats": {
         "total_pollutant": 13,
-        "microplastic": 3,
+        "microplastic": 2,
         "categories": {
-          "药物与个人护理品": 3,
-          "微塑料": 3,
           "重金属与放射性": 3,
-          "纳米材料": 1,
+          "微塑料": 2,
+          "药物与个人护理品": 3,
           "PFAS": 1,
+          "纳米材料": 2,
           "塑化剂与内分泌干扰物": 2,
           "新污染物综合": 1
         },
@@ -1264,21 +1264,6 @@
           ]
         },
         {
-          "theme": "药物与个人护理品",
-          "category": "药物与个人护理品",
-          "article_count": 3,
-          "heat_level": "中",
-          "sample_titles": [
-            "Simultaneous removal of residual antibiotics and conversion of organic nitrogen ",
-            "Attenuating the mobility and pathogenic risks of manure-derived antibiotic resis",
-            "Locking RNA-binding proteins using macrocyclic peptides as a strategy for antibi"
-          ],
-          "writing_angles": [
-            "水环境中的隐形杀手：药物与个人护理品 研究热点解读（本周已有 3 篇相关论文，话题热度较高）",
-            "消毒副产物 + 新污染物：管网末端正在发生什么化学反应？"
-          ]
-        },
-        {
           "theme": "重金属与放射性",
           "category": "重金属与放射性",
           "article_count": 3,
@@ -1294,22 +1279,37 @@
           ]
         },
         {
-          "theme": "塑化剂与内分泌干扰物",
-          "category": "塑化剂与内分泌干扰物",
+          "theme": "药物与个人护理品",
+          "category": "药物与个人护理品",
+          "article_count": 3,
+          "heat_level": "中",
+          "sample_titles": [
+            "Simultaneous removal of residual antibiotics and conversion of organic nitrogen ",
+            "Attenuating the mobility and pathogenic risks of manure-derived antibiotic resis",
+            "Locking RNA-binding proteins using macrocyclic peptides as a strategy for antibi"
+          ],
+          "writing_angles": [
+            "水环境中的隐形杀手：药物与个人护理品 研究热点解读（本周已有 3 篇相关论文，话题热度较高）",
+            "消毒副产物 + 新污染物：管网末端正在发生什么化学反应？"
+          ]
+        },
+        {
+          "theme": "纳米材料",
+          "category": "纳米材料",
           "article_count": 2,
           "heat_level": "中",
           "sample_titles": [
-            "Tailoring Polyamide\nNanofiltration Membranes for Selective\nIon Separation and En",
-            "Native morphology and composition of large-dense-core-vesicles in adrenergic and"
+            "Hierarchically porous amidoxime-functionalized MOF-808 aerogel microreactors for",
+            "Cascade Dechlorination\nand Oxidative Mineralization\nof Halogenated Phenols by a "
           ],
           "writing_angles": [
-            "日常暴露警示：塑化剂与内分泌干扰物 研究告诉了我们什么？",
-            "从职业暴露到家庭环境：塑化剂风险如何层层递进？"
+            "新污染物周报：纳米材料 为何成为近期研究焦点？",
+            "跨期刊观察：JHM 最新论文传递了怎样的研究风向？"
           ]
         }
       ],
       "microplastic_summary": {
-        "count": 3,
+        "count": 2,
         "top_themes": [
           {
             "theme": "生态效应",
@@ -1334,11 +1334,10 @@
         ],
         "key_findings": [
           "【毒性与健康风险、源头与控制、生态效应】Long-term co-exposure to polyethylene microplastics and sulf",
-          "【综合】Land-use contrasts and cross-layer associations of microplas",
           "【检测与表征、环境行为与迁移、生态效应】Global Distribution\nand Direct Radiative Forcing of\nAirborne"
         ],
         "recommended_angles": [
-          "从生态效应切入：最新研究揭示了哪些容易被忽视的风险？（本周已有 3 篇相关论文，话题热度较高）",
+          "从生态效应切入：最新研究揭示了哪些容易被忽视的风险？",
           "对比JHM最新成果：生态效应研究正在发生哪些范式转变？",
           "写给非专业读者：microbial到底意味着什么，我们该如何理解？"
         ]
@@ -1377,18 +1376,6 @@
           "url": "https://doi.org/10.1021/acs.est.6c07435"
         },
         {
-          "title_zh": "Land-use contrasts and cross-layer associations of microplastics in arid soils",
-          "journal": "JHM",
-          "published": "2027-01-01",
-          "categories": [
-            "微塑料"
-          ],
-          "microplastic_themes": [],
-          "why_write": "命中微塑料热点（微塑料/），具备科普/评论写作价值",
-          "suggested_angle": "从微塑料切入：最新研究揭示了哪些容易被忽视的风险？",
-          "url": "https://doi.org/10.1016/j.jhazmat.2026.144516"
-        },
-        {
           "title_zh": "Hierarchically porous amidoxime-functionalized MOF-808 aerogel microreactors for selective uranium extraction from seawater via synergistic coordination",
           "journal": "JHM",
           "published": "2027-01-01",
@@ -1400,6 +1387,18 @@
           "why_write": "命中新污染物热点（重金属与放射性、纳米材料），具备科普/评论写作价值",
           "suggested_angle": "新污染物周报：重金属与放射性 为何成为近期研究焦点？",
           "url": "https://doi.org/10.1016/j.jhazmat.2026.144483"
+        },
+        {
+          "title_zh": "Phosphate-mediated U(VI) immobilization by Pseudomonas aeruginosa Y1 in uranium-contaminated soil",
+          "journal": "JHM",
+          "published": "2027-01-01",
+          "categories": [
+            "重金属与放射性"
+          ],
+          "microplastic_themes": [],
+          "why_write": "命中新污染物热点（重金属与放射性），具备科普/评论写作价值",
+          "suggested_angle": "新污染物周报：重金属与放射性 为何成为近期研究焦点？",
+          "url": "https://doi.org/10.1016/j.jhazmat.2026.144372"
         },
         {
           "title_zh": "Simultaneous removal of residual antibiotics and conversion of organic nitrogen in swine wastewater by 8Mn7Ce3Co5Ox/Al2O3 catalyzed ozonation: Performance and mechanisms",
