@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T07:57:13Z",
+  "updated_at": "2026-12-28T18:33:31Z",
   "journals": {
     "NC": {
       "name": "Nature Communications",
@@ -259,11 +259,11 @@
     {
       "journal": "JHM",
       "journal_name": "Journal of Hazardous Materials",
-      "title": "Nitric oxide-enriched plasma-activated water as an emerging approach for vaccinia virus inactivation",
+      "title": "Cu(II) promotes Pseudomonas putida MnB1-mediated Tl(I) immobilization through stringent-response-associated metabolic reallocation and enhanced enzymatic Mn(II) oxidation",
       "abstract": "",
       "published": "2027-01-01",
-      "doi": "10.1016/j.jhazmat.2026.144545",
-      "url": "https://doi.org/10.1016/j.jhazmat.2026.144545",
+      "doi": "10.1016/j.jhazmat.2026.144532",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144532",
       "title_zh": "",
       "abstract_zh": "（暂无摘要）",
       "pollutant_categories": [],
@@ -309,27 +309,11 @@
     {
       "journal": "JHM",
       "journal_name": "Journal of Hazardous Materials",
-      "title": "Cu(II) promotes Pseudomonas putida MnB1-mediated Tl(I) immobilization through stringent-response-associated metabolic reallocation and enhanced enzymatic Mn(II) oxidation",
+      "title": "Nitric oxide-enriched plasma-activated water as an emerging approach for vaccinia virus inactivation",
       "abstract": "",
       "published": "2027-01-01",
-      "doi": "10.1016/j.jhazmat.2026.144532",
-      "url": "https://doi.org/10.1016/j.jhazmat.2026.144532",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "JHM",
-      "journal_name": "Journal of Hazardous Materials",
-      "title": "Adherence to national particulate matter protective behavior guidelines and environmental contaminant concentrations in young children: The Ko-CHENS cohort study",
-      "abstract": "",
-      "published": "2027-01-01",
-      "doi": "10.1016/j.jhazmat.2026.144609",
-      "url": "https://doi.org/10.1016/j.jhazmat.2026.144609",
+      "doi": "10.1016/j.jhazmat.2026.144545",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144545",
       "title_zh": "",
       "abstract_zh": "（暂无摘要）",
       "pollutant_categories": [],
@@ -353,6 +337,56 @@
       "is_emerging_pollutant": false,
       "microplastic_themes": [],
       "relevance_score": 0
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "Highly crystalline fluorescent covalent organic framework and its imprinted composites for dual-mode detection and removal of 2,4,6-trinitrophenol",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144612",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144612",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "EST",
+      "journal_name": "Environmental Science & Technology",
+      "title": "Correction to “Carbonate-System\nPerturbation\nby Invasive Bivalves Threatens Drinking-Water Security in Calcium-Limited\nCatchments”",
+      "abstract": "",
+      "published": "2026-12-28",
+      "doi": "10.1021/acs.est.6c19210",
+      "url": "https://doi.org/10.1021/acs.est.6c19210",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "EST",
+      "journal_name": "Environmental Science & Technology",
+      "title": "Plasmid-Mediated\nHost Transfers Facilitate the Ecological\nConnectivity of Directly Inputted Antibiotic Resistance Genes in Livestock-Impacted\nWatersheds",
+      "abstract": "Abstract Natural water bodies serve as a critical conduit connecting animal antimicrobial resistance (AMR) to the wider environment, yet how livestock farming influences aquatic resistome assembly and antibiotic resistance gene (ARG) dissemination lacks deep insights. Conventional monitoring frameworks prioritizing antibiotics remain insufficient for explaining resistome dynamics. Here, through a watershed-scale metagenomic investigation on an agricultural island, we demonstrated that aquatic ARG abundance was weakly correlated with antibiotic concentrations but more strongly with fecal-associated bacterial indicators, particularly Escherichia coli (r = 0.47, P = 0.009), while nitrate provided complementary contamination evidence. A Random Forest classification model identified the characteristic ARG subtypes differentiating island water from the adjacent riverine background, which were predominantly harbored by the local livestock reservoir. Sequence-level homologous ARG-sharing events were disproportionately dominated by mobile sul cassettes (47.47%), with resistance plasmids undergoing selective enrichment and contributing to cross-habitat ARG connectivity. These broad-host-range plasmid vectors were associated with putative ARG integration into native aquatic hosts including Nitrospiraceae, with their core backbones circulating globally. Our findings show that livestock farming influences aquatic AMR primarily through discharge of fecal ARGs, while plasmid-dependent host transfers further facilitate their ecological connectivity, suggesting that effective environmental AMR control requires focusing monitoring efforts on the plasmidome.",
+      "published": "2026-12-28",
+      "doi": "10.1021/acs.est.6c10883",
+      "url": "https://doi.org/10.1021/acs.est.6c10883",
+      "title_zh": "",
+      "abstract_zh": "",
+      "pollutant_categories": [
+        "药物与个人护理品"
+      ],
+      "is_microplastic": false,
+      "is_emerging_pollutant": true,
+      "microplastic_themes": [],
+      "relevance_score": 1
     },
     {
       "journal": "EST",
@@ -977,42 +1011,10 @@
       "is_emerging_pollutant": false,
       "microplastic_themes": [],
       "relevance_score": 0
-    },
-    {
-      "journal": "EST",
-      "journal_name": "Environmental Science & Technology",
-      "title": "Spatial\nDistribution of Micropollutants Is Associated\nwith Divergent Ecological Fates in Phyllosphere Biofilms",
-      "abstract": "Abstract Submerged macrophytes host surface biofilms that are critical for aquatic ecological restoration. However, how the spatial organization of these biofilms dictates micropollutant fate and plant–microbiome holobiont stability remains poorly understood. Using the submerged macrophyte Microsorum pteropus as a model, we combined three-dimensional ToF-SIMS imaging, microbial sequencing, and host multiomics analysis to compare two micropollutants. Atenolol was broadly distributed throughout the biofilm, whereas sulfamethoxazole was concentrated at the biofilm surface and in discrete internal regions. The 72 h removal rate of sulfamethoxazole was approximately one-quarter that of atenolol Its restricted distribution may have limited its exposure to reactive oxygen species. Atenolol exposure was associated with lower bacterial diversity and a smaller co-occurrence network than sulfamethoxazole exposure, although the atenolol network had a higher proportion of positive associations and greater modularity. Multiomics analyses further linked sulfamethoxazole exposure to changes in chloroplast proteins that accompanied reduced photosynthetic efficiency in the host macrophyte. Overall, our findings suggest that micropollutant spatial distribution acts as a form of microscale environmental filtering that links degradation efficiency, microbial assembly, and host responses, providing a mechanistic framework for understanding the ecological fate of micropollutants in aquatic bioremediation systems.",
-      "published": "2026-12-22",
-      "doi": "10.1021/acs.est.6c09629",
-      "url": "https://doi.org/10.1021/acs.est.6c09629",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "EST",
-      "journal_name": "Environmental Science & Technology",
-      "title": "Environmental Science\nand Engineering at 75: From\nUnderstanding the Planet to Reimagining Its Future",
-      "abstract": "",
-      "published": "2026-12-22",
-      "doi": "10.1021/acs.est.6c18414",
-      "url": "https://doi.org/10.1021/acs.est.6c18414",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
     }
   ],
   "digest": {
-    "pollutant_count": 13,
+    "pollutant_count": 14,
     "microplastic_count": 2,
     "pollutant_articles": [
       {
@@ -1098,6 +1100,17 @@
         "url": "https://doi.org/10.1016/j.jhazmat.2026.144254"
       },
       {
+        "doi": "10.1021/acs.est.6c10883",
+        "title_zh": "",
+        "journal": "EST",
+        "published": "2026-12-28",
+        "pollutant_categories": [
+          "药物与个人护理品"
+        ],
+        "microplastic_themes": [],
+        "url": "https://doi.org/10.1021/acs.est.6c10883"
+      },
+      {
         "doi": "10.1021/acs.est.6c08260",
         "title_zh": "",
         "journal": "EST",
@@ -1170,14 +1183,14 @@
     ],
     "writing_brief": {
       "date": "2026-12-28",
-      "overview": "本周共整理 13 篇新污染物相关文献（微塑料 2 篇）。当前最热方向为「重金属与放射性」，可结合本土案例或政策语境展开评论。",
+      "overview": "本周共整理 14 篇新污染物相关文献（微塑料 2 篇）。当前最热方向为「药物与个人护理品」，可结合本土案例或政策语境展开评论。",
       "stats": {
-        "total_pollutant": 13,
+        "total_pollutant": 14,
         "microplastic": 2,
         "categories": {
           "重金属与放射性": 3,
           "微塑料": 2,
-          "药物与个人护理品": 3,
+          "药物与个人护理品": 4,
           "PFAS": 1,
           "纳米材料": 2,
           "塑化剂与内分泌干扰物": 2,
@@ -1192,6 +1205,21 @@
         }
       },
       "hot_themes": [
+        {
+          "theme": "药物与个人护理品",
+          "category": "药物与个人护理品",
+          "article_count": 4,
+          "heat_level": "高",
+          "sample_titles": [
+            "Simultaneous removal of residual antibiotics and conversion of organic nitrogen ",
+            "Attenuating the mobility and pathogenic risks of manure-derived antibiotic resis",
+            "Plasmid-Mediated\nHost Transfers Facilitate the Ecological\nConnectivity of Direct"
+          ],
+          "writing_angles": [
+            "水环境中的隐形杀手：药物与个人护理品 研究热点解读（本周已有 4 篇相关论文，话题热度较高）",
+            "消毒副产物 + 新污染物：管网末端正在发生什么化学反应？"
+          ]
+        },
         {
           "theme": "微塑料 · 生态效应",
           "category": "微塑料",
@@ -1276,21 +1304,6 @@
           "writing_angles": [
             "新污染物周报：重金属与放射性 为何成为近期研究焦点？（本周已有 3 篇相关论文，话题热度较高）",
             "跨期刊观察：JHM 最新论文传递了怎样的研究风向？"
-          ]
-        },
-        {
-          "theme": "药物与个人护理品",
-          "category": "药物与个人护理品",
-          "article_count": 3,
-          "heat_level": "中",
-          "sample_titles": [
-            "Simultaneous removal of residual antibiotics and conversion of organic nitrogen ",
-            "Attenuating the mobility and pathogenic risks of manure-derived antibiotic resis",
-            "Locking RNA-binding proteins using macrocyclic peptides as a strategy for antibi"
-          ],
-          "writing_angles": [
-            "水环境中的隐形杀手：药物与个人护理品 研究热点解读（本周已有 3 篇相关论文，话题热度较高）",
-            "消毒副产物 + 新污染物：管网末端正在发生什么化学反应？"
           ]
         },
         {
