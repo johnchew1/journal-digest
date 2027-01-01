@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:59:53Z",
+  "updated_at": "2027-01-01T16:22:32Z",
   "journals": {
     "NC": {
       "name": "Nature Communications",
@@ -15,6 +15,56 @@
     }
   },
   "articles": [
+    {
+      "journal": "EST",
+      "journal_name": "Environmental Science & Technology",
+      "title": "Triclosan Induces\nRetinal Damage and Impairs Visual\nFunction in the Goldfish\n                    <i>Carassius auratus</i>",
+      "abstract": "Abstract Triclosan (TCS) is widely detected in aquatic environments, yet its effects on fish visual function remain unclear. In this study, the visual toxicity of environmentally relevant TCS concentrations was assessed in goldfish Carassius auratus. TCS accumulated in ocular tissues and caused loss of red color preference, attenuated optomotor and optokinetic performance, and reduced electroretinogram (ERG) responses under scotopic and photopic conditions. First, TCS impaired photoreceptor-mediated light capture and phototransduction, as evidenced by reduced rhodopsin and opn1sw immunolabeling, a lower outer-to-inner nuclear layer ratio, and transcriptomic perturbations in phototransduction genes. Second, TCS disrupted retinoid homeostasis, characterized by decreased all-trans-retinol and all-trans-retinoic acid levels, increased all-trans-retinal accumulation, and altered retinoid metabolism-related proteins, potentially impairing visual pigment regeneration. Third, TCS compromised inner retinal signal processing, as indicated by increased inner plexiform layer thickness, reduced ion-transport ATPase activities, transcriptomic perturbation of calcium signaling and neuroactive ligand–receptor interaction pathways, and targeted neurotransmitter evidence of decreased γ-aminobutyric acid (GABA) levels and an altered glutamate/GABA balance. Moreover, oxidative stress, inflammatory responses, and apoptosis may further aggravate retinal injury and functional impairment. Overall, TCS impairs goldfish vision by disrupting photoreceptor activity, retinoid homeostasis, and intraretinal signal transmission.",
+      "published": "2027-01-01",
+      "doi": "10.1021/acs.est.6c08103",
+      "url": "https://doi.org/10.1021/acs.est.6c08103",
+      "title_zh": "",
+      "abstract_zh": "",
+      "pollutant_categories": [
+        "药物与个人护理品"
+      ],
+      "is_microplastic": false,
+      "is_emerging_pollutant": true,
+      "microplastic_themes": [],
+      "relevance_score": 1
+    },
+    {
+      "journal": "EST",
+      "journal_name": "Environmental Science & Technology",
+      "title": "Phase-Resolved Tracking\nof Beryllium and Thallium\nOccurrence in Hard-Rock Lithium Processing: Implications for Environmental\nRisk",
+      "abstract": "Abstract Beryllium (Be) and thallium (Tl) commonly occur in hard-rock lithium ores, but their distribution among mineral phases during processing remains difficult to quantify. We examined concentrates, roasted clinkers, and leaching residues from lepidolite and spodumene processing systems. Mineralogical characterization, in situ trace-element analysis, mineral-constrained non-negative least-squares fitting, and elemental allocation were integrated to estimate phase-specific concentrations. Analysis of approximately 1050 microanalytical points revealed that the median Be and Tl concentrations in lepidolite domains from the concentrate were 32.44 and 50.66 mg/kg, respectively. Following roasting, Be was associated with Ca-bearing phases, including anorthite and cuspidine, whereas Tl was associated with leucite and K-feldspar. In the leaching residue, estimated median Be concentrations were 76.74 mg/kg in anorthite and 66.25 mg/kg in gypsum, while estimated median Tl in leucite reached 82.18 mg/kg. In the spodumene-assigned domains, median Be concentrations increased from 2.39 mg/kg in the concentrate to 16.00 mg/kg after roasting and was 14.49 mg/kg after leaching. These findings reveal distinct mineral associations and concentration changes across the sampled processing stages, providing a mineralogical basis for targeted release and recovery studies. The framework complements bulk measurements and could potentially be adapted to trace-element characterization in other heterogeneous metallurgical residues.",
+      "published": "2027-01-01",
+      "doi": "10.1021/acs.est.6c09023",
+      "url": "https://doi.org/10.1021/acs.est.6c09023",
+      "title_zh": "",
+      "abstract_zh": "",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "EST",
+      "journal_name": "Environmental Science & Technology",
+      "title": "Unifying Reactivity\nand Selectivity in nZVI via a\nHydrophobic Bimetallic Core–Shell Architecture for SCCP Dechlorination",
+      "abstract": "Abstract Short-chain chlorinated paraffins (SCCPs) are persistent organic pollutants of major environmental concern. Their remediation using nanoscale zerovalent iron (nZVI) is severely constrained by poor target selectivity attributed to the hydrophilic surface that repels hydrophobic SCCPs and the high electron demand required for extensive dechlorination. Conventional single-modification strategies are facing a selectivity-reactivity dilemma. Herein, we developed a sulfur and palladium co-doped nZVI architecture (S-Pd/Fe) featuring a hydrophobic FeSx shell and an electronically conductive Pd/Fe core to regulate interfacial electron utilization. The FeSx shell enhanced pollutant accessibility to reactive interfaces and suppressed water-drived side reaction and hydrogen evolution, whereas the Pd/Fe core promoted electron transfer and accelerated C–Cl bond cleavage. This dual-regulation strategy achieved 97.5% SCCP removal within 24 h and a high electron selectivity of 86%, substantially outperforming pristine and singly doped nZVI. Mechanistic and electrochemical results suggest an important role for surface-mediated pathways in SCCP dechlorination. S-Pd/Fe also exhibited excellent stability and low secondary-release risk, retaining approximately 80% of its initial Fe0 content after 90 days of air exposure with negligible Pd leaching after long-term aqueous aging. This work provides a tailored nZVI design strategy that reconciles the selectivity-electron transfer trade-off in the remediation of hydrophobic and highly chlorinated pollutants.",
+      "published": "2027-01-01",
+      "doi": "10.1021/acs.est.6c12321",
+      "url": "https://doi.org/10.1021/acs.est.6c12321",
+      "title_zh": "",
+      "abstract_zh": "",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
     {
       "journal": "JHM",
       "journal_name": "Journal of Hazardous Materials",
@@ -261,27 +311,11 @@
     {
       "journal": "JHM",
       "journal_name": "Journal of Hazardous Materials",
-      "title": "Flash Joule heating-coupled hydrothermal upcycling of Al/Si-rich leaching residue from polishing powder waste into NaA zeolite for efficient heavy metal removal",
+      "title": "Cu(II) promotes Pseudomonas putida MnB1-mediated Tl(I) immobilization through stringent-response-associated metabolic reallocation and enhanced enzymatic Mn(II) oxidation",
       "abstract": "",
       "published": "2027-01-01",
-      "doi": "10.1016/j.jhazmat.2026.144429",
-      "url": "https://doi.org/10.1016/j.jhazmat.2026.144429",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "JHM",
-      "journal_name": "Journal of Hazardous Materials",
-      "title": "Nitric oxide-enriched plasma-activated water as an emerging approach for vaccinia virus inactivation",
-      "abstract": "",
-      "published": "2027-01-01",
-      "doi": "10.1016/j.jhazmat.2026.144545",
-      "url": "https://doi.org/10.1016/j.jhazmat.2026.144545",
+      "doi": "10.1016/j.jhazmat.2026.144532",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144532",
       "title_zh": "",
       "abstract_zh": "（暂无摘要）",
       "pollutant_categories": [],
@@ -309,11 +343,27 @@
     {
       "journal": "JHM",
       "journal_name": "Journal of Hazardous Materials",
-      "title": "Cu(II) promotes Pseudomonas putida MnB1-mediated Tl(I) immobilization through stringent-response-associated metabolic reallocation and enhanced enzymatic Mn(II) oxidation",
+      "title": "Nitric oxide-enriched plasma-activated water as an emerging approach for vaccinia virus inactivation",
       "abstract": "",
       "published": "2027-01-01",
-      "doi": "10.1016/j.jhazmat.2026.144532",
-      "url": "https://doi.org/10.1016/j.jhazmat.2026.144532",
+      "doi": "10.1016/j.jhazmat.2026.144545",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144545",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "JHM",
+      "journal_name": "Journal of Hazardous Materials",
+      "title": "Flash Joule heating-coupled hydrothermal upcycling of Al/Si-rich leaching residue from polishing powder waste into NaA zeolite for efficient heavy metal removal",
+      "abstract": "",
+      "published": "2027-01-01",
+      "doi": "10.1016/j.jhazmat.2026.144429",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144429",
       "title_zh": "",
       "abstract_zh": "（暂无摘要）",
       "pollutant_categories": [],
@@ -343,18 +393,20 @@
     {
       "journal": "JHM",
       "journal_name": "Journal of Hazardous Materials",
-      "title": "Adherence to national particulate matter protective behavior guidelines and environmental contaminant concentrations in young children: The Ko-CHENS cohort study",
+      "title": "Bacillus paranthracis YB‑11 loaded biochar enhances cadmium detoxification effect in tobacco",
       "abstract": "",
       "published": "2027-01-01",
-      "doi": "10.1016/j.jhazmat.2026.144609",
-      "url": "https://doi.org/10.1016/j.jhazmat.2026.144609",
+      "doi": "10.1016/j.jhazmat.2026.144254",
+      "url": "https://doi.org/10.1016/j.jhazmat.2026.144254",
       "title_zh": "",
       "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [],
+      "pollutant_categories": [
+        "重金属与放射性"
+      ],
       "is_microplastic": false,
-      "is_emerging_pollutant": false,
+      "is_emerging_pollutant": true,
       "microplastic_themes": [],
-      "relevance_score": 0
+      "relevance_score": 1
     },
     {
       "journal": "EST",
@@ -373,15 +425,15 @@
       "relevance_score": 0
     },
     {
-      "journal": "NC",
-      "journal_name": "Nature Communications",
-      "title": "Electrum gratings for Extreme lasers",
-      "abstract": "",
-      "published": "2026-12-30",
-      "doi": "10.1038/s41467-026-80537-1",
-      "url": "https://doi.org/10.1038/s41467-026-80537-1",
+      "journal": "EST",
+      "journal_name": "Environmental Science & Technology",
+      "title": "Product Context\nReframes Aquatic Toxicity and Structural\nAlerts of Pesticides",
+      "abstract": "Abstract Differences in toxicity between pesticide formulations and their active ingredients complicate product-level hazard assessment. However, proprietary formulation compositions limit systematic investigation. To address this gap, we used acute toxicity data for Raphidocelis subcapitata, Daphnia magna, and Danio rerio to develop Toxicity Prediction and Structural Alert Identification (TPSAI), an interpretable machine-learning framework with complementary pathways for active ingredients and formulated products. The formulated-product pathway incorporates formulation type and active-ingredient concentration. 5-Fold cross-validation under record-level random splitting yielded mean test R2 values of 0.576–0.714. In matched prediction scenarios, predicted E(L)C50 values for formulations and their active ingredients differed by more than 3.16-fold in 70.4% of the 734 observed species-specific active ingredient–formulation combinations. Under recorded product conditions, residual uncertainty left the contrast direction unresolved for 295 of 297 records within both models’ applicability domains. For interpolation-supported pesticide products registered in China, all point predictions were classified as moderately or highly toxic, and every residual-based interval crossed at least one hazard-category boundary. The analysis identified 562 distinct structural alerts (SAs) across 750 species–SA records. Of 2520 comparisons between formulation types and SAs, 15 met the core criteria. The TPSAI therefore supports product-context aquatic toxicity screening within its applicability domain and identifies structural hypotheses for experimental evaluation.",
+      "published": "2026-12-31",
+      "doi": "10.1021/acs.est.6c09009",
+      "url": "https://doi.org/10.1021/acs.est.6c09009",
       "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
+      "abstract_zh": "",
       "pollutant_categories": [],
       "is_microplastic": false,
       "is_emerging_pollutant": false,
@@ -389,47 +441,15 @@
       "relevance_score": 0
     },
     {
-      "journal": "NC",
-      "journal_name": "Nature Communications",
-      "title": "Room-temperature synthesis of B,N-multi-resonance emitters enabling high-performance, BT.2020-green narrowband electroluminescence",
-      "abstract": "",
-      "published": "2026-12-30",
-      "doi": "10.1038/s41467-026-80344-8",
-      "url": "https://doi.org/10.1038/s41467-026-80344-8",
+      "journal": "EST",
+      "journal_name": "Environmental Science & Technology",
+      "title": "In-Stream Fate of\nContaminants of Global Concern:\nUnderstanding the Role of Photolysis",
+      "abstract": "Abstract Effluent-receiving streams can act as both conduits for anthropogenic contaminants of global concern (CGCs) and environmental buffers that attenuate a subset of these contaminants. This study investigated the fate of CGCs during river transport and the effects of discharge fluctuations on their concentrations in an effluent-dependent stream, employing a Lagrangian sampling scheme. Photolysis, a key natural attenuation process in environmental buffers, was assessed via paired field and laboratory experiments to quantify its contribution to in-stream CGC attenuation and identify the underlying mechanisms. Benzotriazole and sucralose were discharged at high median concentrations (&gt;8600 ng L–1) and remained persistent during river transport, highlighting their potential as wastewater and hydraulic dilution tracers. Hydrochlorothiazide was detected at high concentrations (1200–10 000 ng L–1) but was effectively attenuated via direct photolysis, suggesting that it may serve as an in-stream benchmark indicator for photolysis-driven attenuation. Both rooftop experiments and predictive kinetic modeling confirmed the predominance of direct photolysis in the in-stream hydrochlorothiazide attenuation. Direct and indirect (via 3CDOM*) photolysis also contributed to the in-stream attenuation of ibuprofen and trimethoprim, respectively. Reliable model predictions required time-resolved sunlight irradiance and reach-specific water depth.",
+      "published": "2026-12-31",
+      "doi": "10.1021/acs.est.6c13447",
+      "url": "https://doi.org/10.1021/acs.est.6c13447",
       "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "NC",
-      "journal_name": "Nature Communications",
-      "title": "Adaptive restructuring of Plasmodium falciparum populations associated with malaria resurgence in Rwanda",
-      "abstract": "",
-      "published": "2026-12-30",
-      "doi": "10.1038/s41467-026-80698-z",
-      "url": "https://doi.org/10.1038/s41467-026-80698-z",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "NC",
-      "journal_name": "Nature Communications",
-      "title": "Weight gain and muscle strength trends in Chinese children and young adults through 2035",
-      "abstract": "",
-      "published": "2026-12-30",
-      "doi": "10.1038/s41467-026-80435-6",
-      "url": "https://doi.org/10.1038/s41467-026-80435-6",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
+      "abstract_zh": "",
       "pollutant_categories": [],
       "is_microplastic": false,
       "is_emerging_pollutant": false,
@@ -455,6 +475,54 @@
     {
       "journal": "NC",
       "journal_name": "Nature Communications",
+      "title": "Electrum gratings for Extreme lasers",
+      "abstract": "",
+      "published": "2026-12-30",
+      "doi": "10.1038/s41467-026-80537-1",
+      "url": "https://doi.org/10.1038/s41467-026-80537-1",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "NC",
+      "journal_name": "Nature Communications",
+      "title": "Compliant-boundary-enabled fatigue-resistant flexible metal film conductors",
+      "abstract": "Abstract Fatigue cracking of metallic thin films limits the durability of deformable electronics, particularly under cyclic loading at high strain amplitudes. Here, we develop an Ag/Ag-Mo bilayer film with enhanced fatigue resistance across a broad strain range of 0.7–5% through a composition-structure coupling strategy. The bilayer combines a ductile Ag underlayer with a microstructurally stable Ag-Mo surface layer, connected by an epitaxial-like, mechanically compliant boundary. The Ag-Mo layer suppresses surface crack initiation, while the compliant boundary facilitates dislocation transmission and alleviates interfacial stress concentrations. Meanwhile, grain growth and rotation in the Ag underlayer accommodate cyclic plastic deformation, and strain gradients arising from interlayer mechanical mismatch promote crack blunting and deflection. These synergistic mechanisms enable a fatigue life exceeding 10 6 cycles at 1% strain. Our findings establish a bilayer architectural strategy for improving fatigue resistance in metallic thin films across both low- and high-strain regimes.",
+      "published": "2026-12-30",
+      "doi": "10.1038/s41467-026-80311-3",
+      "url": "https://doi.org/10.1038/s41467-026-80311-3",
+      "title_zh": "",
+      "abstract_zh": "",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "NC",
+      "journal_name": "Nature Communications",
+      "title": "PhysDock: a physics-guided all-atom diffusion model for protein-ligand complex prediction",
+      "abstract": "Abstract Accurate prediction of protein-ligand complexes remains a central challenge in structural biology. Traditional methods are often computationally inefficient and prone to local minima, while deep learning approaches struggle to capture structural flexibility and physical plausibility. We present PhysDock, a physics-guided diffusion model that integrates (i) all-atom diffusion to model ligand flexibility and protein precision-flexibility (i.e., conformational adjustments); (ii) physical priors as diffusion conditioning, alongside two-phase physics guidance during the denoising diffusion to ensure physical plausibility. PhysDock achieves state-of-the-art performance on redocking benchmarks and outperforms leading models by 15% on more challenging cross-docking tasks. Demonstrating practical utility, PhysDock resolves cannabinoid receptor selectivity across diverse molecules, with accuracy matching experimental observations. It also distinguishes most drug candidates from weak binders in virtual screening of TrkC kinase and identifies candidates with structural insights. PhysDock offers a versatile framework for protein-ligand complex prediction, with potential to accelerate structure-based drug discovery.",
+      "published": "2026-12-30",
+      "doi": "10.1038/s41467-026-80211-6",
+      "url": "https://doi.org/10.1038/s41467-026-80211-6",
+      "title_zh": "",
+      "abstract_zh": "",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "NC",
+      "journal_name": "Nature Communications",
       "title": "Tectonic controls on global plant biodiversity distributions",
       "abstract": "Abstract Tectonic and geomorphic processes generate biodiversity by creating new habitats through the creation of mountain relief, but this effect is difficult to distinguish from habitat fragmentation, which can also enhance speciation. We combine global observations and modeling to separate these mechanisms. Using occurrence data for 278,067 vascular plant species, we construct a global richness map at 1° resolution and partition richness into an environmental component, reflecting local resource availability and regional environmental variability, and a residual reflecting regional biogeographical history. Although topographic relief explains much of the global variation in plant richness, significant spatially coherent deviations from relief-driven expectations remain. Positive residual richness is concentrated in tectonically and geomorphically active regions, supporting a role for surface dynamics in promoting speciation and endemism, whereas negative residuals are associated with glaciations and negative climatic effects. These results identify tectonic and geomorphic activity as a fundamental control on global plant-diversity patterns.",
       "published": "2026-12-30",
@@ -471,45 +539,11 @@
     {
       "journal": "NC",
       "journal_name": "Nature Communications",
-      "title": "Combinatorial mutagenesis of N-terminal sequences reveals expanded stability determinants of the Escherichia coli N-degron pathway",
+      "title": "Trap-stabilized SnO2/MXene heterostructure for low-cost, durable and industrial-scale formate electrosynthesis",
       "abstract": "",
       "published": "2026-12-30",
-      "doi": "10.1038/s41467-026-79349-0",
-      "url": "https://doi.org/10.1038/s41467-026-79349-0",
-      "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "NC",
-      "journal_name": "Nature Communications",
-      "title": "Harnessing regioselective aryl migration of pyridone-based aryl-λ3-iodonium salts to access iodine-substituted aryloxypyridines",
-      "abstract": "Abstract While 2- and 4-aryloxypyridines are ubiquitous in pharmaceutical molecules, efficient synthetic strategies—especially for synthesizing scaffolds with diverse multiple substituents on the pyridine core—remain limited. Here we show a hook-and-slide strategy for constructing these scaffolds, involving the in-situ generation of pyridonyl(aryl)iodonium salts from pyridones and Koser’s reagent (hook, C3 selectivity), followed by an iodine-to-oxygen aryl migration (slide, O selectivity). Such newly designed iodonium salts feature dual vicinal nucleophilic sites, and we demonstrate that using C2 − H imidazolium ionic liquids can exclusively transfer the aryl group to the strategic O site. This approach is transition-metal-free, scalable, and applicable to substrates with diverse electronic and steric properties or complex structures. Importantly, the resulting products retain −I and −NH 2 handles that are amenable to downstream derivatizations, enabling extensive exploration of previously inaccessible chemical space. The utility of this approach is further demonstrated through the concise synthesis of multiple pharmaceutical intermediates and a CRF 1 antagonist, CP-376395.",
-      "published": "2026-12-30",
-      "doi": "10.1038/s41467-026-79356-1",
-      "url": "https://doi.org/10.1038/s41467-026-79356-1",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [
-        "药物与个人护理品"
-      ],
-      "is_microplastic": false,
-      "is_emerging_pollutant": true,
-      "microplastic_themes": [],
-      "relevance_score": 1
-    },
-    {
-      "journal": "NC",
-      "journal_name": "Nature Communications",
-      "title": "Built-in electric field driven MXene/perovskite Schottky heterojunction for photo-electro-thermal energy redistribution in thermochromic smart windows",
-      "abstract": "",
-      "published": "2026-12-30",
-      "doi": "10.1038/s41467-026-79146-9",
-      "url": "https://doi.org/10.1038/s41467-026-79146-9",
+      "doi": "10.1038/s41467-026-80106-6",
+      "url": "https://doi.org/10.1038/s41467-026-80106-6",
       "title_zh": "",
       "abstract_zh": "（暂无摘要）",
       "pollutant_categories": [],
@@ -528,22 +562,6 @@
       "url": "https://doi.org/10.1038/s41467-026-79585-4",
       "title_zh": "",
       "abstract_zh": "（暂无摘要）",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "NC",
-      "journal_name": "Nature Communications",
-      "title": "Decoding protein recognition into programmable ligands for rare earth separation",
-      "abstract": "Abstract Rare earth elements are indispensable to modern technologies, yet their near-identical chemistry makes separation intrinsically challenging. Protein-based recognition offers an environmentally benign route but is constrained by limited stability and scalability. Here we report a protein decoding and re-engineering strategy that translates natural metal-binding motifs into programmable small-molecule ligands for aqueous, precipitation-driven rare-earth separation. A virtual ligand library combines protein-derived coordination motifs with macrocycle-inspired preorganization rules and synthetic fragments, and density functional theory with a geometric proximity algorithm prioritizes candidates that reproduce protein-like coordination environments. The resulting bioinspired ligand 18-APA enables efficient single-step partitioning of light and heavy rare earths and resolves closely related heavy lanthanides to >95% purity with SF Lu/Yb = 2.60. Mechanistic analyses link selectivity to coordination mode, stoichiometry, and dynamic speciation, while NdFeB feedstock tests demonstrate high-purity neodymium recovery and ligand reuse over multiple cycles.",
-      "published": "2026-12-30",
-      "doi": "10.1038/s41467-026-79536-z",
-      "url": "https://doi.org/10.1038/s41467-026-79536-z",
-      "title_zh": "",
-      "abstract_zh": "",
       "pollutant_categories": [],
       "is_microplastic": false,
       "is_emerging_pollutant": false,
@@ -585,18 +603,36 @@
     {
       "journal": "NC",
       "journal_name": "Nature Communications",
-      "title": "Kerr soliton generation in ultra-compact photonic devices",
-      "abstract": "",
+      "title": "Decoding protein recognition into programmable ligands for rare earth separation",
+      "abstract": "Abstract Rare earth elements are indispensable to modern technologies, yet their near-identical chemistry makes separation intrinsically challenging. Protein-based recognition offers an environmentally benign route but is constrained by limited stability and scalability. Here we report a protein decoding and re-engineering strategy that translates natural metal-binding motifs into programmable small-molecule ligands for aqueous, precipitation-driven rare-earth separation. A virtual ligand library combines protein-derived coordination motifs with macrocycle-inspired preorganization rules and synthetic fragments, and density functional theory with a geometric proximity algorithm prioritizes candidates that reproduce protein-like coordination environments. The resulting bioinspired ligand 18-APA enables efficient single-step partitioning of light and heavy rare earths and resolves closely related heavy lanthanides to >95% purity with SF Lu/Yb = 2.60. Mechanistic analyses link selectivity to coordination mode, stoichiometry, and dynamic speciation, while NdFeB feedstock tests demonstrate high-purity neodymium recovery and ligand reuse over multiple cycles.",
       "published": "2026-12-30",
-      "doi": "10.1038/s41467-026-78956-1",
-      "url": "https://doi.org/10.1038/s41467-026-78956-1",
+      "doi": "10.1038/s41467-026-79536-z",
+      "url": "https://doi.org/10.1038/s41467-026-79536-z",
       "title_zh": "",
-      "abstract_zh": "（暂无摘要）",
+      "abstract_zh": "",
       "pollutant_categories": [],
       "is_microplastic": false,
       "is_emerging_pollutant": false,
       "microplastic_themes": [],
       "relevance_score": 0
+    },
+    {
+      "journal": "NC",
+      "journal_name": "Nature Communications",
+      "title": "Harnessing regioselective aryl migration of pyridone-based aryl-λ3-iodonium salts to access iodine-substituted aryloxypyridines",
+      "abstract": "Abstract While 2- and 4-aryloxypyridines are ubiquitous in pharmaceutical molecules, efficient synthetic strategies—especially for synthesizing scaffolds with diverse multiple substituents on the pyridine core—remain limited. Here we show a hook-and-slide strategy for constructing these scaffolds, involving the in-situ generation of pyridonyl(aryl)iodonium salts from pyridones and Koser’s reagent (hook, C3 selectivity), followed by an iodine-to-oxygen aryl migration (slide, O selectivity). Such newly designed iodonium salts feature dual vicinal nucleophilic sites, and we demonstrate that using C2 − H imidazolium ionic liquids can exclusively transfer the aryl group to the strategic O site. This approach is transition-metal-free, scalable, and applicable to substrates with diverse electronic and steric properties or complex structures. Importantly, the resulting products retain −I and −NH 2 handles that are amenable to downstream derivatizations, enabling extensive exploration of previously inaccessible chemical space. The utility of this approach is further demonstrated through the concise synthesis of multiple pharmaceutical intermediates and a CRF 1 antagonist, CP-376395.",
+      "published": "2026-12-30",
+      "doi": "10.1038/s41467-026-79356-1",
+      "url": "https://doi.org/10.1038/s41467-026-79356-1",
+      "title_zh": "",
+      "abstract_zh": "",
+      "pollutant_categories": [
+        "药物与个人护理品"
+      ],
+      "is_microplastic": false,
+      "is_emerging_pollutant": true,
+      "microplastic_themes": [],
+      "relevance_score": 1
     },
     {
       "journal": "NC",
@@ -667,13 +703,13 @@
     {
       "journal": "NC",
       "journal_name": "Nature Communications",
-      "title": "Compliant-boundary-enabled fatigue-resistant flexible metal film conductors",
-      "abstract": "Abstract Fatigue cracking of metallic thin films limits the durability of deformable electronics, particularly under cyclic loading at high strain amplitudes. Here, we develop an Ag/Ag-Mo bilayer film with enhanced fatigue resistance across a broad strain range of 0.7–5% through a composition-structure coupling strategy. The bilayer combines a ductile Ag underlayer with a microstructurally stable Ag-Mo surface layer, connected by an epitaxial-like, mechanically compliant boundary. The Ag-Mo layer suppresses surface crack initiation, while the compliant boundary facilitates dislocation transmission and alleviates interfacial stress concentrations. Meanwhile, grain growth and rotation in the Ag underlayer accommodate cyclic plastic deformation, and strain gradients arising from interlayer mechanical mismatch promote crack blunting and deflection. These synergistic mechanisms enable a fatigue life exceeding 10 6 cycles at 1% strain. Our findings establish a bilayer architectural strategy for improving fatigue resistance in metallic thin films across both low- and high-strain regimes.",
+      "title": "Built-in electric field driven MXene/perovskite Schottky heterojunction for photo-electro-thermal energy redistribution in thermochromic smart windows",
+      "abstract": "",
       "published": "2026-12-30",
-      "doi": "10.1038/s41467-026-80311-3",
-      "url": "https://doi.org/10.1038/s41467-026-80311-3",
+      "doi": "10.1038/s41467-026-79146-9",
+      "url": "https://doi.org/10.1038/s41467-026-79146-9",
       "title_zh": "",
-      "abstract_zh": "",
+      "abstract_zh": "（暂无摘要）",
       "pollutant_categories": [],
       "is_microplastic": false,
       "is_emerging_pollutant": false,
@@ -683,13 +719,61 @@
     {
       "journal": "NC",
       "journal_name": "Nature Communications",
-      "title": "PhysDock: a physics-guided all-atom diffusion model for protein-ligand complex prediction",
-      "abstract": "Abstract Accurate prediction of protein-ligand complexes remains a central challenge in structural biology. Traditional methods are often computationally inefficient and prone to local minima, while deep learning approaches struggle to capture structural flexibility and physical plausibility. We present PhysDock, a physics-guided diffusion model that integrates (i) all-atom diffusion to model ligand flexibility and protein precision-flexibility (i.e., conformational adjustments); (ii) physical priors as diffusion conditioning, alongside two-phase physics guidance during the denoising diffusion to ensure physical plausibility. PhysDock achieves state-of-the-art performance on redocking benchmarks and outperforms leading models by 15% on more challenging cross-docking tasks. Demonstrating practical utility, PhysDock resolves cannabinoid receptor selectivity across diverse molecules, with accuracy matching experimental observations. It also distinguishes most drug candidates from weak binders in virtual screening of TrkC kinase and identifies candidates with structural insights. PhysDock offers a versatile framework for protein-ligand complex prediction, with potential to accelerate structure-based drug discovery.",
+      "title": "Combinatorial mutagenesis of N-terminal sequences reveals expanded stability determinants of the Escherichia coli N-degron pathway",
+      "abstract": "",
       "published": "2026-12-30",
-      "doi": "10.1038/s41467-026-80211-6",
-      "url": "https://doi.org/10.1038/s41467-026-80211-6",
+      "doi": "10.1038/s41467-026-79349-0",
+      "url": "https://doi.org/10.1038/s41467-026-79349-0",
       "title_zh": "",
-      "abstract_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "NC",
+      "journal_name": "Nature Communications",
+      "title": "Kerr soliton generation in ultra-compact photonic devices",
+      "abstract": "",
+      "published": "2026-12-30",
+      "doi": "10.1038/s41467-026-78956-1",
+      "url": "https://doi.org/10.1038/s41467-026-78956-1",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "NC",
+      "journal_name": "Nature Communications",
+      "title": "Room-temperature synthesis of B,N-multi-resonance emitters enabling high-performance, BT.2020-green narrowband electroluminescence",
+      "abstract": "",
+      "published": "2026-12-30",
+      "doi": "10.1038/s41467-026-80344-8",
+      "url": "https://doi.org/10.1038/s41467-026-80344-8",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
+      "pollutant_categories": [],
+      "is_microplastic": false,
+      "is_emerging_pollutant": false,
+      "microplastic_themes": [],
+      "relevance_score": 0
+    },
+    {
+      "journal": "NC",
+      "journal_name": "Nature Communications",
+      "title": "Adaptive restructuring of Plasmodium falciparum populations associated with malaria resurgence in Rwanda",
+      "abstract": "",
+      "published": "2026-12-30",
+      "doi": "10.1038/s41467-026-80698-z",
+      "url": "https://doi.org/10.1038/s41467-026-80698-z",
+      "title_zh": "",
+      "abstract_zh": "（暂无摘要）",
       "pollutant_categories": [],
       "is_microplastic": false,
       "is_emerging_pollutant": false,
@@ -893,100 +977,23 @@
       "is_emerging_pollutant": false,
       "microplastic_themes": [],
       "relevance_score": 0
-    },
-    {
-      "journal": "EST",
-      "journal_name": "Environmental Science & Technology",
-      "title": "Measuring UV Inactivation\nKinetics of Airborne Microorganisms:\nFactors, Challenges, and Interpretation",
-      "abstract": "Abstract Ultraviolet (UV) irradiation is increasingly recognized as a promising strategy for inactivating airborne microorganisms in indoor environments. Reliable UV inactivation kinetics are essential for evaluating system performance, comparing microbial susceptibility, developing predictive models, and supporting engineering design. However, reported kinetic values for the same or similar airborne microorganisms often vary substantially across studies, limiting their comparability and transferability. This variability reflects both genuine condition-dependent differences in UV inactivation kinetics and differences across the measurement and interpretation processes, including bioaerosol state, environmental conditions, UV exposure chamber configuration, and fluence determination, sample collection and analytical methods, and assumptions used in kinetic interpretation. This Review examines these factors across the full measurement chain by which UV inactivation kinetics are measured and interpreted. It also provides conditional methodological guidance, recommends reporting elements, and identifies key research needs to improve transparency, comparability, and methodological consistency. By clarifying major sources of variability and uncertainty, this Review provides guidance for interpreting reported kinetic values and supporting the development of standardized measurement and reporting practices, thereby promoting more reliable application of UV air-disinfection technologies.",
-      "published": "2026-12-24",
-      "doi": "10.1021/acs.est.6c09724",
-      "url": "https://doi.org/10.1021/acs.est.6c09724",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "EST",
-      "journal_name": "Environmental Science & Technology",
-      "title": "Tailoring Polyamide\nNanofiltration Membranes for Selective\nIon Separation and Endocrine-Disrupting Compounds Removal: Mechanistic\nInsights into Distinct Transport Behaviors",
-      "abstract": "Abstract Simultaneously achieving efficient ion separation and removal of endocrine-disrupting compounds (EDCs) remains challenging for polyamide (PA) nanofiltration (NF) membranes because of their distinct transport mechanisms. Here, a poly(vinylpyrrolidone) (PVP)-mediated interfacial polymerization strategy was developed to regulate monomer diffusion and interfacial reactions. PVP incorporation produced a thinner, more hydrophilic PA layer with optimized pore characteristics, achieving an ultrahigh water permeance of 41.6 LMH·bar–1 and a Cl–/SO42– selectivity of 145.9. Four EDCs (namely bisphenol A (BPA), atrazine (ATZ), 4-nonylphenol (NP), and 2,4,6-trichlorophenol (TCP)) with comparable molecular weights but different physicochemical properties were selected to evaluate separation performance. Their rejections varied markedly, following the order of RTCP(24.4–50.4%) &gt; RATZ(20.4–26.5%) &gt; RBPA(16.4–20.7%) &gt; RNP(6.7–8.8%), highlighting the complex interplay of multiple mechanisms governing EDC separation beyond size sieving. Ion separation was primarily governed by size and electrostatic exclusion, whereas transport of EDC was influenced by size exclusion, hydrophobic partitioning, and hydration. Potential of mean force calculations further showed that PVP incorporation increased the free-energy barrier for TCP permeation despite the slightly enlarged pores. These findings provide mechanistic insights into the distinct transport behaviors of ion and EDC and offer guidance for the rational design of PA NF membranes for simultaneous ion separation and contaminant removal.",
-      "published": "2026-12-24",
-      "doi": "10.1021/acs.est.6c15315",
-      "url": "https://doi.org/10.1021/acs.est.6c15315",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [
-        "塑化剂与内分泌干扰物"
-      ],
-      "is_microplastic": false,
-      "is_emerging_pollutant": true,
-      "microplastic_themes": [],
-      "relevance_score": 1
-    },
-    {
-      "journal": "EST",
-      "journal_name": "Environmental Science & Technology",
-      "title": "Paired Samarium\nSites Direct Site-Partitioned Oxygen\nTransfer for N2-Selective Electrocatalytic Denitrification",
-      "abstract": "Abstract Electrocatalytic denitrification (ECDN) of nitrate (NO3–) to benign dinitrogen (N2) is attractive for wastewater remediation, yet conventional H*-driven ECDN suffers from intrinsically limited N2 selectivity. In this study, a diatomic samarium catalyst (Sm2-NC) is designed to implement a novel oxygen-atom-transfer (OAT) route to achieve efficient N2-selective ECDN. By spatially decoupling deoxygenation at oxophilic sites from *N coupling at adjacent centers, this architecture enables *N accumulation and direct N–N bond formation. Sm2-NC achieves high nitrate removal (95.3%) with N2 selectivity up to 96.2% and a peak N2 Faradaic efficiency (FE) of 89.4%. Kinetic isotope effect (KIE), differential electrochemical mass spectrometry (DEMS), and operando electrochemical X-ray absorption fine spectroscopy (XAFS) demonstrate that Sm site-dependent OAT pathway is responsible for efficient N2-selective ECDN. Density functional theory (DFT) calculations further show that Sm2-NC facilitates an OAT-mediated deoxygenation process, directing the reaction from NO3– to N2 (*NO3 → *NO2 → *NO → *N → N2) and suppressing the competing NH3 formation pathway. A 240 h continuous test in nitrified municipal secondary effluent further demonstrates stable nitrate removal and N2 selectivity. This work establishes OAT-driven ECDN as a viable design principle for steering nitrate electroreduction toward N2 under practical conditions.",
-      "published": "2026-12-24",
-      "doi": "10.1021/acs.est.6c17417",
-      "url": "https://doi.org/10.1021/acs.est.6c17417",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "EST",
-      "journal_name": "Environmental Science & Technology",
-      "title": "Elucidating the\nImportance of Magnetite Nanosized\nParticles in Emission Reduction Strategy for Power and Steel Plants",
-      "abstract": "Abstract Current air pollution control strategies focus on total particulate matter reduction while largely neglecting the marked toxicity variability among its components, with magnetite nanosized particles (MNPs) representing a globally significant health hazard. Here, two major air-polluting industrial sectors in China, coal-fired power plants (CFPPs) and iron-steel plants (ISPs), were selected to elucidate the importance of MNPs in emission reduction strategies. Our findings indicate that MNPs from ISPs exhibit toxic potency that is up to 10 times higher than that of CFPPs. Notably, MNPs constituted only 10.9 ± 4.9% of CFPP- and ISP-derived nanosized PM by mass, but they contributed 46.1 ± 20.8% of oxidative stress and 40.1 ± 18.8% of cytotoxicity. The toxicity of MNPs is determined by distinct factors, with oxidative stress driven by single-metal(loid) MNPs and Fe-rich MNPs and with cytotoxicity controlled by toxic metal(loid)s (e.g., Zn) associated with Fe-rich MNPs. After ultralow emission retrofits, ISPs emitted 2.1 times more MNP mass than CFPPs, yet their toxicity-adjusted emission indices, with sintering and steelmaking as the dominant contributors, were 26 times higher at the national level. These results suggest that shifting from a mass-based to a toxicity-adjusted approach would more effectively reduce the health burden of industrial air pollution.",
-      "published": "2026-12-24",
-      "doi": "10.1021/acs.est.6c10184",
-      "url": "https://doi.org/10.1021/acs.est.6c10184",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [],
-      "is_microplastic": false,
-      "is_emerging_pollutant": false,
-      "microplastic_themes": [],
-      "relevance_score": 0
-    },
-    {
-      "journal": "EST",
-      "journal_name": "Environmental Science & Technology",
-      "title": "Global Distribution\nand Direct Radiative Forcing of\nAirborne Tire Wear Particles",
-      "abstract": "Abstract Tire wear particles (TWPs) are a major component of nonexhaust traffic emissions, yet their global atmospheric abundance and radiative effects remain poorly constrained. Here, we combine a global TWP generation inventory, atmospheric transport simulations, and measured optical properties to quantify the atmospheric distribution and direct radiative forcing of airborne TWPs. Global road-traffic TWP generation is estimated at 5.05 Mt yr–1 (3.61–6.49 Mt yr–1), with the United States, China, and India as the largest national contributors. Airborne TWPs are concentrated over traffic-intensive midlatitude regions of the Northern Hemisphere, particularly western Europe, East Asia, and the eastern United States. The annual fields yield global means of 28.54 ng m–3 near the surface and 0.056 mg m–2 in the column. The mean all-sky top-of-atmosphere shortwave direct radiative forcing was 0.032 W m–2 (range, 0.0014–0.098 W m–2), equivalent to about 89% of the modeled forcing from traffic-related black carbon. These results identify airborne TWPs as a potentially climatically relevant light-absorbing component of nonexhaust traffic emissions.",
-      "published": "2026-12-24",
-      "doi": "10.1021/acs.est.6c07435",
-      "url": "https://doi.org/10.1021/acs.est.6c07435",
-      "title_zh": "",
-      "abstract_zh": "",
-      "pollutant_categories": [
-        "微塑料"
-      ],
-      "is_microplastic": true,
-      "is_emerging_pollutant": true,
-      "microplastic_themes": [
-        "检测与表征",
-        "环境行为与迁移",
-        "生态效应"
-      ],
-      "relevance_score": 4
     }
   ],
   "digest": {
     "pollutant_count": 15,
-    "microplastic_count": 3,
+    "microplastic_count": 2,
     "pollutant_articles": [
+      {
+        "doi": "10.1021/acs.est.6c08103",
+        "title_zh": "",
+        "journal": "EST",
+        "published": "2027-01-01",
+        "pollutant_categories": [
+          "药物与个人护理品"
+        ],
+        "microplastic_themes": [],
+        "url": "https://doi.org/10.1021/acs.est.6c08103"
+      },
       {
         "doi": "10.1016/j.jhazmat.2026.144570",
         "title_zh": "",
@@ -1081,6 +1088,17 @@
         "url": "https://doi.org/10.1016/j.jhazmat.2026.144516"
       },
       {
+        "doi": "10.1016/j.jhazmat.2026.144254",
+        "title_zh": "",
+        "journal": "JHM",
+        "published": "2027-01-01",
+        "pollutant_categories": [
+          "重金属与放射性"
+        ],
+        "microplastic_themes": [],
+        "url": "https://doi.org/10.1016/j.jhazmat.2026.144254"
+      },
+      {
         "doi": "10.1038/s41467-026-79356-1",
         "title_zh": "",
         "journal": "NC",
@@ -1134,85 +1152,57 @@
         ],
         "microplastic_themes": [],
         "url": "https://doi.org/10.1021/acs.est.6c08260"
-      },
-      {
-        "doi": "10.1021/acs.est.6c15315",
-        "title_zh": "",
-        "journal": "EST",
-        "published": "2026-12-24",
-        "pollutant_categories": [
-          "塑化剂与内分泌干扰物"
-        ],
-        "microplastic_themes": [],
-        "url": "https://doi.org/10.1021/acs.est.6c15315"
-      },
-      {
-        "doi": "10.1021/acs.est.6c07435",
-        "title_zh": "",
-        "journal": "EST",
-        "published": "2026-12-24",
-        "pollutant_categories": [
-          "微塑料"
-        ],
-        "microplastic_themes": [
-          "检测与表征",
-          "环境行为与迁移",
-          "生态效应"
-        ],
-        "url": "https://doi.org/10.1021/acs.est.6c07435"
       }
     ],
     "writing_brief": {
-      "date": "2026-12-31",
-      "overview": "本周共整理 15 篇新污染物相关文献，其中微塑料 3 篇。研究热点集中在「生态效应」，建议优先从微塑料日常暴露、环境归趋或健康风险角度组织写作。",
+      "date": "2027-01-01",
+      "overview": "本周共整理 15 篇新污染物相关文献（微塑料 2 篇）。当前最热方向为「药物与个人护理品」，可结合本土案例或政策语境展开评论。",
       "stats": {
         "total_pollutant": 15,
-        "microplastic": 3,
+        "microplastic": 2,
         "categories": {
-          "微塑料": 3,
-          "重金属与放射性": 3,
-          "药物与个人护理品": 4,
+          "药物与个人护理品": 5,
+          "微塑料": 2,
+          "重金属与放射性": 4,
           "PFAS": 2,
           "纳米材料": 2,
-          "塑化剂与内分泌干扰物": 2
+          "塑化剂与内分泌干扰物": 1
         },
         "microplastic_themes": {
           "毒性与健康风险": 1,
           "源头与控制": 1,
-          "生态效应": 2,
-          "检测与表征": 1,
-          "环境行为与迁移": 1
+          "生态效应": 1
         }
       },
       "hot_themes": [
         {
           "theme": "药物与个人护理品",
           "category": "药物与个人护理品",
-          "article_count": 4,
+          "article_count": 5,
           "heat_level": "高",
           "sample_titles": [
+            "Triclosan Induces\nRetinal Damage and Impairs Visual\nFunction in the Goldfish\n   ",
             "Simultaneous removal of residual antibiotics and conversion of organic nitrogen ",
-            "Attenuating the mobility and pathogenic risks of manure-derived antibiotic resis",
-            "Harnessing regioselective aryl migration of pyridone-based aryl-λ3-iodonium salt"
+            "Attenuating the mobility and pathogenic risks of manure-derived antibiotic resis"
           ],
           "writing_angles": [
-            "水环境中的隐形杀手：药物与个人护理品 研究热点解读（本周已有 4 篇相关论文，话题热度较高）",
+            "水环境中的隐形杀手：药物与个人护理品 研究热点解读（本周已有 5 篇相关论文，话题热度较高）",
             "消毒副产物 + 新污染物：管网末端正在发生什么化学反应？"
           ]
         },
         {
-          "theme": "微塑料 · 生态效应",
-          "category": "微塑料",
-          "article_count": 2,
+          "theme": "重金属与放射性",
+          "category": "重金属与放射性",
+          "article_count": 4,
           "heat_level": "高",
           "sample_titles": [
-            "Long-term co-exposure to polyethylene microplastics and sulfamethoxazole impairs",
-            "Global Distribution\nand Direct Radiative Forcing of\nAirborne Tire Wear Particles"
+            "Phosphate-mediated U(VI) immobilization by Pseudomonas aeruginosa Y1 in uranium-",
+            "Hierarchically porous amidoxime-functionalized MOF-808 aerogel microreactors for",
+            "Bacillus paranthracis YB‑11 loaded biochar enhances cadmium detoxification effec"
           ],
           "writing_angles": [
-            "从生态效应切入：最新研究揭示了哪些容易被忽视的风险？",
-            "对比JHM最新成果：生态效应研究正在发生哪些范式转变？",
-            "写给非专业读者：microbial到底意味着什么，我们该如何理解？"
+            "新污染物周报：重金属与放射性 为何成为近期研究焦点？（本周已有 4 篇相关论文，话题热度较高）",
+            "跨期刊观察：JHM 最新论文传递了怎样的研究风向？"
           ]
         },
         {
@@ -1244,46 +1234,17 @@
           ]
         },
         {
-          "theme": "微塑料 · 检测与表征",
+          "theme": "微塑料 · 生态效应",
           "category": "微塑料",
           "article_count": 1,
           "heat_level": "高",
           "sample_titles": [
-            "Global Distribution\nand Direct Radiative Forcing of\nAirborne Tire Wear Particles"
+            "Long-term co-exposure to polyethylene microplastics and sulfamethoxazole impairs"
           ],
           "writing_angles": [
-            "从检测与表征切入：最新研究揭示了哪些容易被忽视的风险？",
-            "对比EST最新成果：检测与表征研究正在发生哪些范式转变？",
-            "写给非专业读者：quantif到底意味着什么，我们该如何理解？"
-          ]
-        },
-        {
-          "theme": "微塑料 · 环境行为与迁移",
-          "category": "微塑料",
-          "article_count": 1,
-          "heat_level": "高",
-          "sample_titles": [
-            "Global Distribution\nand Direct Radiative Forcing of\nAirborne Tire Wear Particles"
-          ],
-          "writing_angles": [
-            "从环境行为与迁移切入：最新研究揭示了哪些容易被忽视的风险？",
-            "对比EST最新成果：环境行为与迁移研究正在发生哪些范式转变？",
-            "写给非专业读者：transport到底意味着什么，我们该如何理解？"
-          ]
-        },
-        {
-          "theme": "重金属与放射性",
-          "category": "重金属与放射性",
-          "article_count": 3,
-          "heat_level": "中",
-          "sample_titles": [
-            "Phosphate-mediated U(VI) immobilization by Pseudomonas aeruginosa Y1 in uranium-",
-            "Hierarchically porous amidoxime-functionalized MOF-808 aerogel microreactors for",
-            "Kinetic stabilization of weakly-coordinating inks toward industrial-scale fabric"
-          ],
-          "writing_angles": [
-            "新污染物周报：重金属与放射性 为何成为近期研究焦点？（本周已有 3 篇相关论文，话题热度较高）",
-            "跨期刊观察：JHM 最新论文传递了怎样的研究风向？"
+            "从生态效应切入：最新研究揭示了哪些容易被忽视的风险？",
+            "对比JHM最新成果：生态效应研究正在发生哪些范式转变？",
+            "写给非专业读者：microbial到底意味着什么，我们该如何理解？"
           ]
         },
         {
@@ -1299,15 +1260,38 @@
             "PFAS 研究新进展：PFAS——公众最需要知道什么？",
             "从实验室到现实：最新 PFAS 毒性/归趋研究如何影响治理逻辑？"
           ]
+        },
+        {
+          "theme": "纳米材料",
+          "category": "纳米材料",
+          "article_count": 2,
+          "heat_level": "中",
+          "sample_titles": [
+            "Hierarchically porous amidoxime-functionalized MOF-808 aerogel microreactors for",
+            "Cascade Dechlorination\nand Oxidative Mineralization\nof Halogenated Phenols by a "
+          ],
+          "writing_angles": [
+            "新污染物周报：纳米材料 为何成为近期研究焦点？",
+            "跨期刊观察：JHM 最新论文传递了怎样的研究风向？"
+          ]
+        },
+        {
+          "theme": "塑化剂与内分泌干扰物",
+          "category": "塑化剂与内分泌干扰物",
+          "article_count": 1,
+          "heat_level": "低",
+          "sample_titles": [
+            "Food-related activities are associated with altered hand loadings of synthetic p"
+          ],
+          "writing_angles": [
+            "日常暴露警示：塑化剂与内分泌干扰物 研究告诉了我们什么？",
+            "从职业暴露到家庭环境：塑化剂风险如何层层递进？"
+          ]
         }
       ],
       "microplastic_summary": {
-        "count": 3,
+        "count": 2,
         "top_themes": [
-          {
-            "theme": "生态效应",
-            "count": 2
-          },
           {
             "theme": "毒性与健康风险",
             "count": 1
@@ -1317,23 +1301,18 @@
             "count": 1
           },
           {
-            "theme": "检测与表征",
-            "count": 1
-          },
-          {
-            "theme": "环境行为与迁移",
+            "theme": "生态效应",
             "count": 1
           }
         ],
         "key_findings": [
           "【毒性与健康风险、源头与控制、生态效应】Long-term co-exposure to polyethylene microplastics and sulf",
-          "【综合】Land-use contrasts and cross-layer associations of microplas",
-          "【检测与表征、环境行为与迁移、生态效应】Global Distribution\nand Direct Radiative Forcing of\nAirborne"
+          "【综合】Land-use contrasts and cross-layer associations of microplas"
         ],
         "recommended_angles": [
-          "从生态效应切入：最新研究揭示了哪些容易被忽视的风险？（本周已有 3 篇相关论文，话题热度较高）",
-          "对比JHM最新成果：生态效应研究正在发生哪些范式转变？",
-          "写给非专业读者：microbial到底意味着什么，我们该如何理解？"
+          "从毒性与健康风险切入：最新研究揭示了哪些容易被忽视的风险？",
+          "对比JHM最新成果：毒性与健康风险研究正在发生哪些范式转变？",
+          "写给非专业读者：exposure到底意味着什么，我们该如何理解？"
         ]
       },
       "daily_picks": [
@@ -1352,22 +1331,6 @@
           "why_write": "命中微塑料热点（微塑料/毒性与健康风险、源头与控制），具备科普/评论写作价值",
           "suggested_angle": "从毒性与健康风险切入：最新研究揭示了哪些容易被忽视的风险？",
           "url": "https://doi.org/10.1016/j.jhazmat.2026.144570"
-        },
-        {
-          "title_zh": "Global Distribution\nand Direct Radiative Forcing of\nAirborne Tire Wear Particles",
-          "journal": "EST",
-          "published": "2026-12-24",
-          "categories": [
-            "微塑料"
-          ],
-          "microplastic_themes": [
-            "检测与表征",
-            "环境行为与迁移",
-            "生态效应"
-          ],
-          "why_write": "命中微塑料热点（微塑料/检测与表征、环境行为与迁移），具备科普/评论写作价值",
-          "suggested_angle": "从检测与表征切入：最新研究揭示了哪些容易被忽视的风险？",
-          "url": "https://doi.org/10.1021/acs.est.6c07435"
         },
         {
           "title_zh": "Land-use contrasts and cross-layer associations of microplastics in arid soils",
@@ -1393,6 +1356,18 @@
           "why_write": "命中新污染物热点（重金属与放射性、纳米材料），具备科普/评论写作价值",
           "suggested_angle": "新污染物周报：重金属与放射性 为何成为近期研究焦点？",
           "url": "https://doi.org/10.1016/j.jhazmat.2026.144483"
+        },
+        {
+          "title_zh": "Triclosan Induces\nRetinal Damage and Impairs Visual\nFunction in the Goldfish\n                    <i>Carassius auratus</i>",
+          "journal": "EST",
+          "published": "2027-01-01",
+          "categories": [
+            "药物与个人护理品"
+          ],
+          "microplastic_themes": [],
+          "why_write": "命中新污染物热点（药物与个人护理品），具备科普/评论写作价值",
+          "suggested_angle": "水环境中的隐形杀手：药物与个人护理品 研究热点解读",
+          "url": "https://doi.org/10.1021/acs.est.6c08103"
         },
         {
           "title_zh": "Phosphate-mediated U(VI) immobilization by Pseudomonas aeruginosa Y1 in uranium-contaminated soil",
